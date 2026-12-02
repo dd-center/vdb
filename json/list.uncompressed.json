@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1795869264
+    "timestamp": 1796198892
   },
   "vtbs": [
     {
@@ -118481,6 +118481,23 @@
         "cn": "狐尾润",
         "jp": "狐尾うるる",
         "en": "KobiUruru",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "3eabf9fd-e484-5b1f-96b9-60a86d75fcc2",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707038819421130",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "狐岁岁Psycho",
         "default": "cn"
       }
     },
