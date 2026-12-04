@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411766
+    "timestamp": 1796411906
   },
   "vtbs": [
     {
@@ -5401,6 +5401,23 @@
       "name": {
         "extra": [],
         "cn": "恐啡肽芋头_Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "8f96b41b-5f79-5de2-9892-88bd07c5e855",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "24528433",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Koshkaaa",
         "default": "cn"
       }
     },
