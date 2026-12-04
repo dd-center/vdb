@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796415043
+    "timestamp": 1796415076
   },
   "vtbs": [
     {
@@ -13888,6 +13888,23 @@
       "name": {
         "extra": [],
         "cn": "creammarchen7",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "037790ac-ef50-5741-a434-863c5497ea59",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "172872071",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "c星苍",
         "default": "cn"
       }
     },
