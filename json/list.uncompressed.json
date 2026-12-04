@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411353
+    "timestamp": 1796411394
   },
   "vtbs": [
     {
@@ -185273,6 +185273,23 @@
       "name": {
         "extra": [],
         "cn": "黑弦_Channel",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7dc9aa6a-6ae9-5133-878a-a47286efdcbf",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "2528735",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "黑手文和",
         "default": "cn"
       }
     },
