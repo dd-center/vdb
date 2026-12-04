@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412753
+    "timestamp": 1796412925
   },
   "vtbs": [
     {
@@ -60835,6 +60835,23 @@
       "name": {
         "extra": [],
         "cn": "孤独Kodoku",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "5a10513b-515b-562d-8250-f4d6212d0112",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "9113589",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "孤独黑猫KuroNeko",
         "default": "cn"
       }
     },
