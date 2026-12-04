@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411927
+    "timestamp": 1796412048
   },
   "vtbs": [
     {
@@ -36184,6 +36184,25 @@
       },
       "group": "7893a9ee-da88-54f3-8005-023fc8095d8a",
       "group_name": "SparkQ电光社"
+    },
+    {
+      "uuid": "41e1fbaa-2b0e-5f7c-86de-2ae218b4beb5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546917921360382",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "凛华Reika",
+        "default": "cn"
+      },
+      "group": "208c906f-cd5d-567d-a8f5-6067d9d78fd2",
+      "group_name": "银潮project(北立交桥)"
     },
     {
       "uuid": "5aa720b6-7ea2-50cb-89d5-8139a8b6575e",
@@ -132309,9 +132328,7 @@
         "extra": [],
         "cn": "礼原恋rei",
         "default": "cn"
-      },
-      "group": "208c906f-cd5d-567d-a8f5-6067d9d78fd2",
-      "group_name": "银潮project(北立交桥)"
+      }
     },
     {
       "uuid": "d9ae6bb5-d6a1-5ea7-b7c4-922e80cd5135",
@@ -179306,6 +179323,25 @@
         "cn": "風花りんofficial",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "ce8ea492-30b7-5ac8-9c47-818d0edf329a",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546689960938016",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "風見ロク",
+        "default": "cn"
+      },
+      "group": "208c906f-cd5d-567d-a8f5-6067d9d78fd2",
+      "group_name": "银潮project(北立交桥)"
     },
     {
       "uuid": "2ab7a8f9-8e81-5f52-912a-85962af9c83f",
