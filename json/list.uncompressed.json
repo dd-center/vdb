@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411283
+    "timestamp": 1796411353
   },
   "vtbs": [
     {
@@ -167032,6 +167032,23 @@
       },
       "group": "6eec14e5-38cd-504f-a995-b7bd15b4c51f",
       "group_name": "猫铃社"
+    },
+    {
+      "uuid": "a75f491f-cba4-51de-a2aa-79ffe415c2a6",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3115540",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "酱油油Yulia",
+        "default": "cn"
+      }
     },
     {
       "uuid": "c865cdad-4dff-5d91-85ce-af0002658444",
