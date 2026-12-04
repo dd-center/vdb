@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796413248
+    "timestamp": 1796413834
   },
   "vtbs": [
     {
@@ -134956,6 +134956,23 @@
       "name": {
         "extra": [],
         "cn": "秋绮akii",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "dffac440-5cb3-5fa0-a0c6-35f499af77a1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "218105859",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "秋華_Lycor",
         "default": "cn"
       }
     },
