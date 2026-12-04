@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411554
+    "timestamp": 1796411591
   },
   "vtbs": [
     {
@@ -3634,6 +3634,25 @@
         "cn": "Evelonda-飒旦",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "b25e1065-ea87-5a77-9b06-9ea866c69316",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3537113379244856",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "en": "Evra_Channel",
+        "default": "en"
+      },
+      "group": "f65ba9d4-5a1e-5cc1-af48-276466f4c978",
+      "group_name": "八木百货"
     },
     {
       "uuid": "c5f42540-da4e-57de-b4bb-9a3ba91d7494",
@@ -67797,6 +67816,23 @@
         "extra": [],
         "cn": "小鸠",
         "en": "kobato",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "48d6cb9f-2e25-55b2-ad2d-d13daebf9fbd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "5684520",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小鸠公主大魔王",
         "default": "cn"
       }
     },
