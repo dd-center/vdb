@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411906
+    "timestamp": 1796411927
   },
   "vtbs": [
     {
@@ -83575,6 +83575,25 @@
       },
       "group": "820597b7-9f1d-5ad4-83db-66aa8aef89f2",
       "group_name": "夕映结社"
+    },
+    {
+      "uuid": "02acafd4-196a-5387-b12a-08ca026857a5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546628862511170",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "星妮Venis",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "575a7989-2622-5ddb-ba55-f4eefa561c31",
