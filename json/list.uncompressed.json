@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796413834
+    "timestamp": 1796413928
   },
   "vtbs": [
     {
@@ -53553,6 +53553,23 @@
       "name": {
         "extra": [],
         "cn": "夜樱诺娅_Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a37a9040-19fd-5fe2-950c-fa994aba1072",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546668817451349",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "夜樱透-代号zero3",
         "default": "cn"
       }
     },
@@ -143641,6 +143658,23 @@
       "name": {
         "extra": [],
         "cn": "缱落铃",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7aba6211-362a-5ad3-b978-39cb98568063",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "21156552",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "罐头Candream",
         "default": "cn"
       }
     },
