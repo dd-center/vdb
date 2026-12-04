@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411439
+    "timestamp": 1796411468
   },
   "vtbs": [
     {
@@ -1842,6 +1842,23 @@
       },
       "group": "745fdb2e-e624-5852-804f-7493f9b4f56b",
       "group_name": "NIJISANJI EN"
+    },
+    {
+      "uuid": "b89f521b-2d51-57ae-91e3-829068c40f12",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546379957832076",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Asuka香香呀",
+        "default": "cn"
+      }
     },
     {
       "uuid": "b5c6e989-a2e8-53f0-86ca-42fef72d629e",
