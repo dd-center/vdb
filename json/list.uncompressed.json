@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411671
+    "timestamp": 1796411766
   },
   "vtbs": [
     {
@@ -59296,6 +59296,23 @@
       "name": {
         "extra": [],
         "cn": "妲小喵",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c9876ab5-f972-506c-984e-38c312e2d283",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3760969",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "妹红星音_Channel",
         "default": "cn"
       }
     },
