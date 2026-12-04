@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796414423
+    "timestamp": 1796414437
   },
   "vtbs": [
     {
@@ -109605,6 +109605,23 @@
         "extra": [],
         "jp": "泰迪熊奴奴丝",
         "default": "jp"
+      }
+    },
+    {
+      "uuid": "dfbcd5e0-23f5-5c36-aed2-5055f49ae08b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "26578128",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "泱泱keiko",
+        "default": "cn"
       }
     },
     {
