@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796414437
+    "timestamp": 1796414974
   },
   "vtbs": [
     {
@@ -82353,6 +82353,25 @@
         "cn": "时渔仔",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "a5a01ade-5026-5b76-a4d6-7cf49135f643",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546864460761385",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "时羽hane",
+        "default": "cn"
+      },
+      "group": "748b837a-0f27-55d8-aae1-695e4cb77aff",
+      "group_name": "冬日之家Ultra（北立交桥）"
     },
     {
       "uuid": "7c116061-9794-5c77-ac33-3a8b2baa2175",
