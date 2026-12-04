@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411468
+    "timestamp": 1796411554
   },
   "vtbs": [
     {
@@ -108471,6 +108471,25 @@
       },
       "group": "fb7977c3-8198-5021-a136-3c8de14290f7",
       "group_name": "猫邮社"
+    },
+    {
+      "uuid": "b602d160-1f0a-5b58-8458-4cde42dc4277",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "2011231120",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "泠奈rina",
+        "default": "cn"
+      },
+      "group": "5f2eac9f-dc17-577f-a22a-19003e81fcdf",
+      "group_name": "问尘仙会"
     },
     {
       "uuid": "84ed2f19-6181-540d-9132-c480236c8b3f",
