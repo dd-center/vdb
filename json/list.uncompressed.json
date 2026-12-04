@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796413056
+    "timestamp": 1796413186
   },
   "vtbs": [
     {
@@ -177177,6 +177177,23 @@
       "name": {
         "extra": [],
         "cn": "霞水母Cyan",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "26813c8b-6274-51a0-bb07-cf2c5e33651f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706998208072555",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "霞间凪_Nagi",
         "default": "cn"
       }
     },
