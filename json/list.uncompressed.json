@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796413235
+    "timestamp": 1796413248
   },
   "vtbs": [
     {
@@ -88439,6 +88439,23 @@
       "name": {
         "extra": [],
         "cn": "晚晚Babe",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "e985a8fb-818f-5ff9-b022-e440947900e9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "65244998",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "晚晚Vania",
         "default": "cn"
       }
     },
