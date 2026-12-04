@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412066
+    "timestamp": 1796412146
   },
   "vtbs": [
     {
@@ -15666,6 +15666,23 @@
       "name": {
         "extra": [],
         "cn": "sekyota_落",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "2df9aa79-2497-545e-8894-cbc2c17009e0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "66796740",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "serin塞琳",
         "default": "cn"
       }
     },
