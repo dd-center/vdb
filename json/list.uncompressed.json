@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796413186
+    "timestamp": 1796413235
   },
   "vtbs": [
     {
@@ -67235,6 +67235,23 @@
       "name": {
         "extra": [],
         "cn": "小野小町-",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "9e9311bf-9075-5343-9857-cf6dcc58d4df",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "7879659",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小野彪",
         "default": "cn"
       }
     },
