@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412625
+    "timestamp": 1796412753
   },
   "vtbs": [
     {
@@ -85784,6 +85784,23 @@
         "extra": [],
         "cn": "星萝Cone",
         "default": "cn"
+      }
+    },
+    {
+      "uuid": "0acdcd7b-d8e0-5b96-9119-0ca425b6f62e",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1075012883",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "CN": "星落Memento",
+        "default": "CN"
       }
     },
     {
