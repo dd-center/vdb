@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796411591
+    "timestamp": 1796411671
   },
   "vtbs": [
     {
@@ -129333,6 +129333,23 @@
       "name": {
         "extra": [],
         "cn": "百合鸽Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "4249a9ce-5bab-5943-9d4a-0a3b9a99b34b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "9597086",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "百啾",
         "default": "cn"
       }
     },
