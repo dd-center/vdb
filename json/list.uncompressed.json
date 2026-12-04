@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412146
+    "timestamp": 1796412182
   },
   "vtbs": [
     {
@@ -45563,8 +45563,8 @@
         "cn": "呼呼miku",
         "default": "cn"
       },
-      "group": "748b837a-0f27-55d8-aae1-695e4cb77aff",
-      "group_name": "冬日之家Ultra（北立交桥）"
+      "group": "0224316a-592e-547c-89b6-9f4f4e425779",
+      "group_name": "猫猫祟祟（北立交桥）"
     },
     {
       "uuid": "385ea97f-a969-5555-8001-a484b605f84f",
@@ -152091,6 +152091,23 @@
       "name": {
         "extra": [],
         "cn": "茉宁Yukina",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "56819eea-8326-5681-8a56-419c7e208674",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707033335368220",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "茉宇Mute",
         "default": "cn"
       }
     },
