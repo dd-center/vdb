@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412048
+    "timestamp": 1796412066
   },
   "vtbs": [
     {
@@ -130914,6 +130914,23 @@
       "name": {
         "extra": [],
         "cn": "真白茉由_Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "3bd1a007-014f-5764-a6d4-49709b8257e3",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546665839495884",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "真真大王o",
         "default": "cn"
       }
     },
