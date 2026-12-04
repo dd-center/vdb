@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796198892
+    "timestamp": 1796411268
   },
   "vtbs": [
     {
@@ -162993,6 +162993,23 @@
         "extra": [],
         "cn": "费尔南",
         "en": "Fernand",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c48e328c-3c8c-570b-bce4-903394944302",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546706689919310",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "费莉Cia",
         "default": "cn"
       }
     },
