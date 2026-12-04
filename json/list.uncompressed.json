@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412245
+    "timestamp": 1796412625
   },
   "vtbs": [
     {
@@ -69999,6 +69999,25 @@
         "cn": "嶌永爱娜Official",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "147e2087-d492-5f28-a979-a7a5ce4c3375",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707026662230240",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "en": "巍也_Veyr",
+        "default": "en"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
     },
     {
       "uuid": "2beb34e2-49c8-50b1-a46c-b819937a9a3a",
