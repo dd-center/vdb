@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796412182
+    "timestamp": 1796412245
   },
   "vtbs": [
     {
@@ -107354,6 +107354,23 @@
       "name": {
         "extra": [],
         "cn": "沁禾子",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "45304adc-e6fe-557d-b87f-f6e813f8ac58",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707046025234552",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "沁若若Tina",
         "default": "cn"
       }
     },
