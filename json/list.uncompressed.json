@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796485167
+    "timestamp": 1796485347
   },
   "vtbs": [
     {
@@ -78033,6 +78033,23 @@
       "name": {
         "extra": [],
         "cn": "悠一wakareno",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "dcbf3c8b-919d-59d1-9b91-1a328c65a706",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1282573699",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "悠七堕恋",
         "default": "cn"
       }
     },
