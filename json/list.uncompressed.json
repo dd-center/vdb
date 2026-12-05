@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450063
+    "timestamp": 1796450184
   },
   "vtbs": [
     {
@@ -143886,6 +143886,25 @@
         "cn": "缱落铃",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "e1ac6e33-0065-5529-ad44-f85c6dcd807f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "300053253",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "缺土的图兔兔",
+        "default": "cn"
+      },
+      "group": "8d3239cd-4811-570e-a968-7c582e46ead0",
+      "group_name": "MZ次元"
     },
     {
       "uuid": "7aba6211-362a-5ad3-b978-39cb98568063",
