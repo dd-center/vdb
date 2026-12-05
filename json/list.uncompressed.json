@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796457113
+    "timestamp": 1796457272
   },
   "vtbs": [
     {
@@ -46853,6 +46853,25 @@
       }
     },
     {
+      "uuid": "83021be6-0dd0-5db5-a075-15e229caf592",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "85996232",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "咿喔ioo_",
+        "default": "cn"
+      },
+      "group": "1edd1879-cb76-5d8e-aba4-f39e9e357937",
+      "group_name": "梦屿计划"
+    },
+    {
       "uuid": "78eaada7-8ea9-5f74-bd55-1dbdd6cec45e",
       "type": "vtuber",
       "bot": false,
@@ -50605,6 +50624,25 @@
         "cn": "基路伯cherub",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "bfb67d0f-e012-5c05-95cf-1f9c4e253eed",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546781036055061",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "堇月Getsu",
+        "default": "cn"
+      },
+      "group": "1edd1879-cb76-5d8e-aba4-f39e9e357937",
+      "group_name": "梦屿计划"
     },
     {
       "uuid": "a460af86-2655-5850-ab5c-07ddd1b44813",
@@ -101299,6 +101337,24 @@
       }
     },
     {
+      "uuid": "1edd1879-cb76-5d8e-aba4-f39e9e357937",
+      "type": "group",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546975259592811",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "梦屿计划",
+        "default": "cn"
+      },
+      "group": "1edd1879-cb76-5d8e-aba4-f39e9e357937"
+    },
+    {
       "uuid": "9ee7cc1c-9a2d-5e98-b48a-4aa257396a21",
       "type": "vtuber",
       "bot": false,
@@ -110415,6 +110471,25 @@
         "cn": "洁绯",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "af70b0fa-87f0-5c55-84fb-cdfc81699d65",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546947329722602",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "洄音Kaine",
+        "default": "cn"
+      },
+      "group": "1edd1879-cb76-5d8e-aba4-f39e9e357937",
+      "group_name": "梦屿计划"
     },
     {
       "uuid": "40c05a62-a5a1-52eb-9f00-23491975284e",
@@ -121015,6 +121090,25 @@
         "cn": "猫屋敷梨梨Official",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "cde52bc6-6676-5571-901b-49b2d8a60dc9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707024988703619",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "猫屋敷结衣Yui",
+        "default": "cn"
+      },
+      "group": "1edd1879-cb76-5d8e-aba4-f39e9e357937",
+      "group_name": "梦屿计划"
     },
     {
       "uuid": "b7b3181e-525d-53a9-9349-93f8fd1a7cec",
@@ -172806,6 +172900,25 @@
         "cn": "阿尔瓦Alvar",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "ab613586-f258-5834-bbfb-aed9cf4d79a8",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706970957678829",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "阿尔芙Alefa",
+        "default": "cn"
+      },
+      "group": "1edd1879-cb76-5d8e-aba4-f39e9e357937",
+      "group_name": "梦屿计划"
     },
     {
       "uuid": "de90eec1-0deb-5588-852c-84e8e2dc0ca9",
