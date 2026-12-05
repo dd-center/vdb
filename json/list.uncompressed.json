@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796449851
+    "timestamp": 1796449989
   },
   "vtbs": [
     {
@@ -107865,6 +107865,23 @@
       "name": {
         "extra": [],
         "cn": "沉阳-SWODIER",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "d84a1309-507d-58c5-8bbe-3fa46409bd72",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "389308",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "沉默寡言老末花",
         "default": "cn"
       }
     },
