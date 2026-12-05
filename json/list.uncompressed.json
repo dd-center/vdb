@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796452058
+    "timestamp": 1796452572
   },
   "vtbs": [
     {
@@ -10754,6 +10754,23 @@
       "name": {
         "extra": [],
         "cn": "Sky_despair米宇君",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "35a36bc4-0a79-54e3-b042-d97bdecf3965",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "12849008",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Slime-团子",
         "default": "cn"
       }
     },
