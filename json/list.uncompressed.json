@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796451306
+    "timestamp": 1796451359
   },
   "vtbs": [
     {
@@ -37105,6 +37105,23 @@
       }
     },
     {
+      "uuid": "e929dd5d-f47f-5b1b-a1af-bac8cabbb01d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "98702110",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "初Chuly",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "c2d9c987-f84d-5a6c-a43e-729c4036674c",
       "type": "vtuber",
       "bot": false,
@@ -53435,6 +53452,23 @@
       "name": {
         "extra": [],
         "cn": "夜明魔寻_Offical",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "00f42c93-3db2-5ba0-bbce-f3e361fc6d85",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3691008629934123",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "夜昼梦",
         "default": "cn"
       }
     },
