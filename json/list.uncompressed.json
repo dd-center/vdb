@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796473748
+    "timestamp": 1796478244
   },
   "vtbs": [
     {
@@ -73398,6 +73398,23 @@
       "name": {
         "extra": [],
         "cn": "幻月丶ルーリア",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7dfe84b0-6baa-5593-9a0a-1ad8cb81b6cd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546930292459644",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "幻月星Aoi",
         "default": "cn"
       }
     },
