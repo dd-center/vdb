@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456003
+    "timestamp": 1796456038
   },
   "vtbs": [
     {
@@ -79484,6 +79484,23 @@
       },
       "group": "0cd8f345-3228-52ae-bf9e-d2aae75d7846",
       "group_name": "光年神话"
+    },
+    {
+      "uuid": "145203c4-e7b7-57b5-b0b2-d0559afb0621",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706961679878260",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "托玛莉Tomari",
+        "default": "cn"
+      }
     },
     {
       "uuid": "e7fde270-06b6-5e01-a828-09132352e1af",
