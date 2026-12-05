@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796452572
+    "timestamp": 1796454657
   },
   "vtbs": [
     {
@@ -54904,6 +54904,25 @@
         "cn": "大花猫喵喵鱼",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "a26b92b8-6849-522a-932d-01d6ccde777d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "15786749",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "大萌是只菜猫",
+        "default": "cn"
+      },
+      "group": "e67fb222-1c4e-5f19-84da-9e8beba2c365",
+      "group_name": "ChaosLiveSprout"
     },
     {
       "uuid": "a1bc5ff2-0b40-59f7-a499-7ce1e83a88f7",
