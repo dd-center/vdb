@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456542
+    "timestamp": 1796456551
   },
   "vtbs": [
     {
@@ -153395,6 +153395,25 @@
       "group_name": "VirtuaReal"
     },
     {
+      "uuid": "826846a6-1757-5739-a268-dfc0ae0995f4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690980817504959",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "茶嘉Chaga",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
+    },
+    {
       "uuid": "4e6b6aa2-beaf-5c1d-acc2-9e784396cd8c",
       "type": "vtuber",
       "bot": false,
@@ -154167,7 +154186,7 @@
       "bot": false,
       "accounts": [
         {
-          "id": "3546695497419689",
+          "id": "3690973123054389",
           "type": "official",
           "platform": "bilibili"
         }
@@ -158351,6 +158370,25 @@
         "cn": "蓬莱寺樱花",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "030a4bc3-68ad-5637-861e-5e66e1593245",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706997289519315",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "蓮R3NN",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "571fabae-20ad-50eb-84d4-c450257a0d0e",
