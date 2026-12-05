@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796458308
+    "timestamp": 1796458326
   },
   "vtbs": [
     {
@@ -97104,6 +97104,23 @@
       "name": {
         "extra": [],
         "cn": "柚子咪Miyuki",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "be6e0e0b-be79-5bc0-9fa8-9dbf73b804a5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "179289084",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "柚子芒布丁",
         "default": "cn"
       }
     },
