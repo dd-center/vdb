@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796455773
+    "timestamp": 1796455861
   },
   "vtbs": [
     {
@@ -104814,6 +104814,23 @@
       "name": {
         "extra": [],
         "cn": "欣然大小姐驾到",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "29f9e3c3-7311-5d65-9373-821bb06636a7",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "9206311",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "欧依oi",
         "default": "cn"
       }
     },
