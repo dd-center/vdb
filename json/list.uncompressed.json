@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464532
+    "timestamp": 1796464608
   },
   "vtbs": [
     {
@@ -103850,6 +103850,25 @@
         "cn": "槍間蘿北子_Official",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "95850811-cbb1-52d4-be0e-1401ffb2306f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "30056722",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "槐夏十伍",
+        "default": "cn"
+      },
+      "group": "9548b50d-dbb9-5b8e-9a4f-a86239ac14ca",
+      "group_name": "极光社"
     },
     {
       "uuid": "1b678f52-426b-59ac-a3b7-f91d4f27e969",
