@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456707
+    "timestamp": 1796456970
   },
   "vtbs": [
     {
@@ -93849,6 +93849,33 @@
       },
       "group": "8d3239cd-4811-570e-a968-7c582e46ead0",
       "group_name": "MZ次元"
+    },
+    {
+      "uuid": "06a69cbc-6bbc-5e0e-81c9-3a87eb5ef01d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "629325955",
+          "type": "official",
+          "platform": "bilibili"
+        },
+        {
+          "id": "@PIAOASUI",
+          "type": "official",
+          "platform": "twitter"
+        },
+        {
+          "id": "朴阿穗ParkA-sui",
+          "type": "official",
+          "platform": "youtubeAt"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "朴阿穗",
+        "default": "cn"
+      }
     },
     {
       "uuid": "5be69f30-0546-5d08-bb80-7aef22a6feab",
