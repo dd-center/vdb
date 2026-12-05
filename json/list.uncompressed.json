@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796454976
+    "timestamp": 1796455006
   },
   "vtbs": [
     {
@@ -24921,6 +24921,23 @@
       "group_name": "尼比陆"
     },
     {
+      "uuid": "cd174b0f-36ea-5a4a-90f1-bb08d57475a7",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546910533093593",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "久我山眠",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "278161ae-bbb7-5866-8e02-876ab2c6fc50",
       "type": "vtuber",
       "bot": false,
@@ -42341,6 +42358,25 @@
         "en": "Qyan",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "fb378ace-538a-57aa-8d51-18d5b528c2a4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "12557622",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "卿玖Jio",
+        "default": "cn"
+      },
+      "group": "cb8f50eb-2127-5a65-acef-df8ebe3743a4",
+      "group_name": "纸片人计划"
     },
     {
       "uuid": "0d034232-4fce-5f41-b9ac-d4a394d75694",
