@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796466354
+    "timestamp": 1796466500
   },
   "vtbs": [
     {
@@ -50963,6 +50963,25 @@
         "cn": "塔妮娅Cloud",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "a2f343f8-f6b6-51e8-96fa-cb4255509bc9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747557769481831",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "塔弥tami",
+        "default": "cn"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
     },
     {
       "uuid": "26beac47-77d4-5abf-b08c-74b3dbea5226",
