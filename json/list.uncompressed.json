@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796459316
+    "timestamp": 1796459348
   },
   "vtbs": [
     {
@@ -42712,6 +42712,25 @@
         "cn": "叉烧Chashu",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "83dfc0f8-7c79-5b66-8130-13cddab77ee3",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546746976209253",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "友伽利刹那",
+        "default": "cn"
+      },
+      "group": "6a8d2bed-dc2e-5ce1-a3bd-e31317aa4e23",
+      "group_name": "VirtuaReal"
     },
     {
       "uuid": "0a5cfd2b-fc33-50ef-be6d-06486f5dcc4c",
