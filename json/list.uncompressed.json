@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796494511
+    "timestamp": 1796495522
   },
   "vtbs": [
     {
@@ -129011,6 +129011,23 @@
       "name": {
         "extra": [],
         "cn": "白星baxing",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "4de86950-43fb-5849-bb81-e391e394063b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546587097729425",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "白星澈_Astra",
         "default": "cn"
       }
     },
