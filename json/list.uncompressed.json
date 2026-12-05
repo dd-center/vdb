@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796465181
+    "timestamp": 1796465218
   },
   "vtbs": [
     {
@@ -140404,6 +140404,23 @@
       "name": {
         "extra": [],
         "cn": "糖酥方程式",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "ddf1ae76-7155-51ac-a910-6fe76a9e292d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3537123747564074",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "糖里糖气",
         "default": "cn"
       }
     },
