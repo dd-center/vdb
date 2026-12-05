@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796458341
+    "timestamp": 1796458519
   },
   "vtbs": [
     {
@@ -85570,6 +85570,23 @@
       }
     },
     {
+      "uuid": "42dc1914-f301-5c26-8ff6-075608bf4268",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546734525417877",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "星涧Sirius",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "ebd7961c-01a1-55f5-a0bd-dd3eafe496b5",
       "type": "vtuber",
       "bot": false,
@@ -97652,6 +97669,23 @@
       },
       "group": "a43eee3d-839d-54ff-90cb-d9045437de30",
       "group_name": "コーロンサス学園"
+    },
+    {
+      "uuid": "eb77cfb7-bf58-550b-beed-7440eb57cd13",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690970554043029",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "柯渺-ww",
+        "default": "cn"
+      }
     },
     {
       "uuid": "fbbdac7c-2005-52ab-90cc-7176b5677121",
