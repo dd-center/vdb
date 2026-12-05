@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796455679
+    "timestamp": 1796455766
   },
   "vtbs": [
     {
@@ -96362,6 +96362,23 @@
       }
     },
     {
+      "uuid": "9ba99827-ee12-561b-83c9-411c70ea4581",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "162142706",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "柒司喵",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "2b22f9c7-e6a4-5812-9be5-2e3871a09c6c",
       "type": "vtuber",
       "bot": false,
@@ -110874,6 +110891,23 @@
       },
       "group": "507b983e-c810-542e-b686-87f514722181",
       "group_name": "多维变奏MDV"
+    },
+    {
+      "uuid": "e3086c71-b3ec-5edc-9817-f008c89a106e",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546916528851290",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "洛特可可",
+        "default": "cn"
+      }
     },
     {
       "uuid": "55797449-3b40-5987-a9c5-6c098f0eba43",
