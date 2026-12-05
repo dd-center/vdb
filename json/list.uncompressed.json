@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450275
+    "timestamp": 1796450598
   },
   "vtbs": [
     {
@@ -113629,6 +113629,23 @@
       "group_name": "ChaosLiveSprout"
     },
     {
+      "uuid": "32869689-4048-57ac-b64d-d2fbbcc13c10",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "17827691",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "渊丞",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "8e1baf2f-a703-5ef5-82c1-2f2a19840d7b",
       "type": "vtuber",
       "bot": false,
@@ -163102,6 +163119,23 @@
       "name": {
         "extra": [],
         "cn": "豆油拌饭",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a476159f-9cdc-5816-adaf-5db81d350bc7",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546706543118520",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "豆腐TOFU_rix",
         "default": "cn"
       }
     },
