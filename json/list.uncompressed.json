@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796482228
+    "timestamp": 1796485167
   },
   "vtbs": [
     {
@@ -89795,6 +89795,23 @@
       }
     },
     {
+      "uuid": "6c2486d5-a4ec-55b9-a916-3f3a55832269",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690972464548510",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "晴宝Eagle",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "86d51b18-3577-5f19-a901-5f8c8b8e7f74",
       "type": "vtuber",
       "bot": false,
@@ -95088,6 +95105,23 @@
       "name": {
         "extra": [],
         "cn": "杏羔_Ancou",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "35221c95-279e-5e0b-8462-8b6b3d9f7443",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "504545980",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "杏茶茶Qia",
         "default": "cn"
       }
     },
