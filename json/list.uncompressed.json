@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456580
+    "timestamp": 1796456707
   },
   "vtbs": [
     {
@@ -76675,6 +76675,23 @@
       "name": {
         "extra": [],
         "cn": "快乐_浅川",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "41e07962-6b2b-50d4-a0bd-8bf6bd7d5177",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "334877831",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "快乐的红小兔Molili",
         "default": "cn"
       }
     },
