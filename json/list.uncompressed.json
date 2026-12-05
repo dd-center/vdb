@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796457272
+    "timestamp": 1796457306
   },
   "vtbs": [
     {
@@ -172724,6 +172724,23 @@
       },
       "group": "9548b50d-dbb9-5b8e-9a4f-a86239ac14ca",
       "group_name": "极光社"
+    },
+    {
+      "uuid": "12d312ce-170b-58b2-b7c7-19f3dd6a8742",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546562676394905",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "阿妤Yuki",
+        "default": "cn"
+      }
     },
     {
       "uuid": "8763e60d-22db-5589-84ef-f9c7c9329331",
