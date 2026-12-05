@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796493767
+    "timestamp": 1796494511
   },
   "vtbs": [
     {
@@ -47581,6 +47581,23 @@
       "name": {
         "extra": [],
         "cn": "哲十八Sigma诶",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f6fa9a54-bd4f-5db4-b351-6abc55149081",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546658560280939",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "唏呐呐",
         "default": "cn"
       }
     },
