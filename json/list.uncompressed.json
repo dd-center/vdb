@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796485347
+    "timestamp": 1796489973
   },
   "vtbs": [
     {
@@ -68642,6 +68642,23 @@
       "name": {
         "extra": [],
         "cn": "小鸠公主大魔王",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "ecb69dba-2312-5c2f-8579-aabe2a1e90de",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "8539732",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小鸡蛋eggie",
         "default": "cn"
       }
     },
