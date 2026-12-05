@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796467597
+    "timestamp": 1796473748
   },
   "vtbs": [
     {
@@ -158275,6 +158275,23 @@
       "name": {
         "extra": [],
         "cn": "萧迟归sunset",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "4571e627-11f4-5835-9b7a-bc9c8a9eb3b9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747580701838572",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "萨德夫人",
         "default": "cn"
       }
     },
