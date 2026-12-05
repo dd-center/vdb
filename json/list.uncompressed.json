@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796459199
+    "timestamp": 1796459316
   },
   "vtbs": [
     {
@@ -90689,6 +90689,23 @@
       "name": {
         "extra": [],
         "cn": "月伴Luna",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "62cc4aaa-2612-5748-b989-b53a01afce88",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546956995495968",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "月伶Cynthia",
         "default": "cn"
       }
     },
