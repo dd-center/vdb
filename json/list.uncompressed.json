@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796451670
+    "timestamp": 1796451964
   },
   "vtbs": [
     {
@@ -65693,6 +65693,23 @@
       "name": {
         "extra": [],
         "cn": "小桃芝Momo",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f2c68090-45dd-504e-bd63-c3d0e72ae6d4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546620750727564",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小梅梅烦脑",
         "default": "cn"
       }
     },
