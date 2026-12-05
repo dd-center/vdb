@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464718
+    "timestamp": 1796464909
   },
   "vtbs": [
     {
@@ -59097,6 +59097,23 @@
       "name": {
         "extra": [],
         "cn": "奶茶姬",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "89dc2818-6dcf-54ee-a3ac-e98e11b7db8d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546739954944289",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "奶西姆提loli",
         "default": "cn"
       }
     },
@@ -159783,6 +159800,23 @@
       },
       "group": "7126d95d-9311-5691-a2de-88d978486297",
       "group_name": "天枢project"
+    },
+    {
+      "uuid": "5f7c786b-26be-5a6d-bee8-4da0ba35a66a",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546900229785808",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "蕾娜蒂恩Renardine",
+        "default": "cn"
+      }
     },
     {
       "uuid": "d11a0fd3-c773-503f-aae5-18e9ad3ac3d0",
