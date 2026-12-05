@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796458010
+    "timestamp": 1796458035
   },
   "vtbs": [
     {
@@ -85721,6 +85721,23 @@
         "extra": [],
         "cn": "星熠_Official",
         "default": "cn"
+      }
+    },
+    {
+      "uuid": "2b17b17e-0393-5295-87da-8110ee007973",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "244166648",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "kr": "星特拉Tella",
+        "default": "kr"
       }
     },
     {
