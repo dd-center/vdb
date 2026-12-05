@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796497775
+    "timestamp": 1796497955
   },
   "vtbs": [
     {
@@ -170090,6 +170090,23 @@
       "name": {
         "extra": [],
         "cn": "里奈Rina",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "faa91c18-7f0c-5c4d-adab-6fb7a49ab7d9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "43931326",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "里欧leo小鲨鱼",
         "default": "cn"
       }
     },
