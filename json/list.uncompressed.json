@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796496261
+    "timestamp": 1796496653
   },
   "vtbs": [
     {
@@ -57215,6 +57215,23 @@
       "name": {
         "extra": [],
         "cn": "夹心曲奇Miao",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "73bf2079-12d6-52d8-881b-274b922d2a73",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1363377",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "夹心橙子_オレンジ",
         "default": "cn"
       }
     },
