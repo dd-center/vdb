@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796457043
+    "timestamp": 1796457109
   },
   "vtbs": [
     {
@@ -54051,6 +54051,23 @@
       "name": {
         "extra": [],
         "cn": "夜维Ive",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "21b37f79-3c83-5fe0-9372-e6e53b81d3cc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747575433792411",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "夜羽音瑠奈",
         "default": "cn"
       }
     },
@@ -138634,6 +138651,23 @@
       "name": {
         "extra": [],
         "cn": "米田木_茜",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "28088b09-43c8-56da-9b6f-e031f4b010fb",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "326798716",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "米粒儿_Mii",
         "default": "cn"
       }
     },
