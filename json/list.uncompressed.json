@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796458519
+    "timestamp": 1796459199
   },
   "vtbs": [
     {
@@ -152621,6 +152621,23 @@
       "name": {
         "extra": [],
         "cn": "苏清海",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "046c0d50-2845-56ac-90e1-f10bb7c8c4bc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3494374681872751",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "苏祁-suki",
         "default": "cn"
       }
     },
