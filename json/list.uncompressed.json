@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796478244
+    "timestamp": 1796479127
   },
   "vtbs": [
     {
@@ -104990,6 +104990,23 @@
       },
       "group": "9abdd959-092b-59ab-aa0e-c4a8a310094a",
       "group_name": "Virtual放送部"
+    },
+    {
+      "uuid": "7c48e38e-8eb5-54c4-92d9-5b968d85b676",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "258777056",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "橘枳Kitsu",
+        "default": "cn"
+      }
     },
     {
       "uuid": "fc69c27f-bf6f-5c30-90d2-0423aad8fa4e",
