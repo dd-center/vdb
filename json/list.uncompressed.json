@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796480507
+    "timestamp": 1796482228
   },
   "vtbs": [
     {
@@ -90801,6 +90801,25 @@
         "cn": "最poi的Nia",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "3162da17-657a-51d4-a9f8-949f491a5d99",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "8430418",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "最上原CHU2",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "4da1a040-97c0-5fe0-802c-2c2ea53172cc",
