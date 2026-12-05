@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796480458
+    "timestamp": 1796480507
   },
   "vtbs": [
     {
@@ -108209,6 +108209,23 @@
       "name": {
         "extra": [],
         "cn": "江洋芋",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "747d950f-810b-52e2-bd1d-9c7d304c2d58",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1120744711",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "江皖小轻茶",
         "default": "cn"
       }
     },
