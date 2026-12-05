@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796449777
+    "timestamp": 1796449851
   },
   "vtbs": [
     {
@@ -148130,6 +148130,23 @@
       },
       "group": "5f2eac9f-dc17-577f-a22a-19003e81fcdf",
       "group_name": "问尘仙会"
+    },
+    {
+      "uuid": "7c4d8dc9-eeeb-56ce-b558-eccae47fa4bd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3494350638025240",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "芙可伊keyi",
+        "default": "cn"
+      }
     },
     {
       "uuid": "bd6d604f-1433-5b52-b01d-8d5e9fac5723",
