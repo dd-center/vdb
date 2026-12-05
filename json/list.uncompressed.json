@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796449989
+    "timestamp": 1796450038
   },
   "vtbs": [
     {
@@ -122345,6 +122345,24 @@
       }
     },
     {
+      "uuid": "d4dc9148-00f0-52f5-a3cd-236141582407",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546685426894914",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "玛米",
+        "en": "Mamie",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "cfa0b6aa-3089-57f1-9708-90abda1aea57",
       "type": "vtuber",
       "bot": false,
@@ -146051,6 +146069,23 @@
       },
       "group": "a32f4ed5-ce5c-545f-bc6b-03fa2b3e6a9c",
       "group_name": "三垣四象project"
+    },
+    {
+      "uuid": "746864a0-956d-5ca2-a23d-f1491e4056bc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "266143242",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "腿腿Jo_Asen",
+        "default": "cn"
+      }
     },
     {
       "uuid": "fb55afe9-9328-5250-9635-abfd1b6c0381",
