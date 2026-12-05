@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796454922
+    "timestamp": 1796454976
   },
   "vtbs": [
     {
@@ -161330,6 +161330,23 @@
       },
       "group": "e67fb222-1c4e-5f19-84da-9e8beba2c365",
       "group_name": "ChaosLiveSprout"
+    },
+    {
+      "uuid": "af97d3a0-0652-5f1f-99ff-069d1768f4fb",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706944531466688",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "西野柚子OvO",
+        "default": "cn"
+      }
     },
     {
       "uuid": "a0ad0818-45d9-59e6-b714-52355b10ae11",
