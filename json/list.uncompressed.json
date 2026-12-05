@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796462894
+    "timestamp": 1796463151
   },
   "vtbs": [
     {
@@ -1909,6 +1909,23 @@
       "name": {
         "extra": [],
         "cn": "Atom玲",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "e1b69fbe-38d4-5b40-8e12-7f53548d45f5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3493290622060700",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Aukiu",
         "default": "cn"
       }
     },
@@ -21518,6 +21535,25 @@
       }
     },
     {
+      "uuid": "1210dd42-1fce-5905-a4ed-a577194e258c",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706993445439670",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "一杪不是秒",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
+    },
+    {
       "uuid": "d9688931-4cdc-55c3-8ceb-7d56effd9ec9",
       "type": "vtuber",
       "bot": false,
@@ -37175,6 +37211,23 @@
       "group_name": "ProjectViberglow"
     },
     {
+      "uuid": "a38c1002-c386-52bd-9989-eb4282685ce2",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "13834126",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "刘一刀_Ordinary",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "d2e06bfb-9c57-5e9c-957b-9f4d805e8a92",
       "type": "vtuber",
       "bot": false,
@@ -40098,6 +40151,23 @@
       "name": {
         "extra": [],
         "cn": "千葉春桜",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "30a9540c-31cf-51db-b395-e01dd3cd5d9e",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546729020394298",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "千蚀vita",
         "default": "cn"
       }
     },
@@ -60405,6 +60475,23 @@
       }
     },
     {
+      "uuid": "4b74db3e-ccd4-5988-a72d-d5e61b862498",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "252342579",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "娅卿Ecci",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "36b624d2-9641-5a7a-aea0-a7b9ef6dc6ce",
       "type": "vtuber",
       "bot": false,
@@ -60719,6 +60806,25 @@
         "cn": "婉沁sin",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "34f0a2eb-ed2d-52f6-84cd-d8393db35cac",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "78885084",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "婉翾Xena",
+        "default": "cn"
+      },
+      "group": "5074200f-7ef8-5480-920e-6c21f74cedd6",
+      "group_name": "幻想社Fantas1A"
     },
     {
       "uuid": "f31f4968-fe95-50cf-a8b0-82fa9c26ca68",
@@ -63112,6 +63218,23 @@
       },
       "group": "40e82f4e-40d8-539c-87c8-ed17c6ea519f",
       "group_name": "Hololive"
+    },
+    {
+      "uuid": "a5b7f6c9-849f-55c6-ba79-754087b322e3",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546855992461744",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "实生Verdu",
+        "default": "cn"
+      }
     },
     {
       "uuid": "3d8da53b-3339-5af4-a740-2c5cbede07cc",
@@ -83822,6 +83945,25 @@
       "group_name": "chaoslive"
     },
     {
+      "uuid": "dbcf003e-4aa5-564c-b3d3-2b3626524cab",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690999725426925",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "星依Seii",
+        "default": "cn"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
+    },
+    {
       "uuid": "e77735af-ff34-56e3-aab0-ea8bab587e87",
       "type": "vtuber",
       "bot": false,
@@ -84714,6 +84856,25 @@
       },
       "group": "a466cec7-5670-59a2-8dd4-66d1a73ad32a",
       "group_name": "玄月神"
+    },
+    {
+      "uuid": "7bb787bd-1d8f-5404-b9b3-335247a29e54",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1755331",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "星川Haruto",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "0dc709d4-3c77-5a89-9e58-67213aebd34d",
@@ -94445,6 +94606,23 @@
       "name": {
         "extra": [],
         "cn": "杉见",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "096d1ef2-9da5-578e-873e-e6223b4a0dda",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1630337324",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "李冉晞_新衣建模中",
         "default": "cn"
       }
     },
@@ -106442,6 +106620,25 @@
       }
     },
     {
+      "uuid": "4c5fb6e2-bd9e-5f46-a604-dcaee7524ff6",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706952697776630",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "水無月灯花",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
+    },
+    {
       "uuid": "b57f0b23-8fb9-5d1e-9184-507d85fc277c",
       "type": "vtuber",
       "bot": false,
@@ -111767,6 +111964,23 @@
       }
     },
     {
+      "uuid": "2c0bab32-160b-5696-8dd8-1411891c64a0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "486399016",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "派露_Momoko",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "c062fd56-12c9-59b0-95fd-f6d23486ee7a",
       "type": "vtuber",
       "bot": false,
@@ -114969,6 +115183,25 @@
         "cn": "游希yuuki",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "6a591014-e072-55b0-ad41-79c560454291",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690984768539483",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "游漪_yuu",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "4dfabebe-3d17-5bcd-875d-19c0d817def1",
