@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450237
+    "timestamp": 1796450275
   },
   "vtbs": [
     {
@@ -25988,6 +25988,23 @@
       "name": {
         "extra": [],
         "cn": "九咪kisu",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "93bfdc90-0f22-5ab2-ac70-b355d2a6db28",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "19893070",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "九咪呼噜大王",
         "default": "cn"
       }
     },
@@ -170467,6 +170484,23 @@
       "name": {
         "extra": [],
         "cn": "锦瑜lris",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "73b9a371-4b8e-591a-a002-ebda10d109e9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1837110614",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "锦秋秋_柿柿顺栗",
         "default": "cn"
       }
     },
