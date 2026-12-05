@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796490625
+    "timestamp": 1796491065
   },
   "vtbs": [
     {
@@ -56348,6 +56348,23 @@
       "name": {
         "extra": [],
         "cn": "天然呆森酱",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "4ee31ddd-0b07-53a9-ad0a-e3176f0e1a8e",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "28094189",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "天狗浩奇",
         "default": "cn"
       }
     },
