@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450184
+    "timestamp": 1796450227
   },
   "vtbs": [
     {
@@ -172373,6 +172373,23 @@
         "extra": [],
         "cn": "阿月今天也很聪明",
         "default": "cn"
+      }
+    },
+    {
+      "uuid": "896dd832-368f-50f2-af68-cdf9df5dbb22",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "628564179",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "CN": "阿来教戏腔",
+        "default": "CN"
       }
     },
     {
