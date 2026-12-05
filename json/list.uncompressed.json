@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450598
+    "timestamp": 1796451117
   },
   "vtbs": [
     {
@@ -119315,6 +119315,23 @@
       "name": {
         "extra": [],
         "cn": "狐羽桜channel",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "861f9e26-acbb-5be2-b30d-09a1956073fd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "8136579",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "狐阿岚alandhe",
         "default": "cn"
       }
     },
