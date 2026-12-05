@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796451359
+    "timestamp": 1796451420
   },
   "vtbs": [
     {
@@ -48552,6 +48552,23 @@
       "name": {
         "extra": [],
         "cn": "喵田柚希Yuki",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c8df4699-9536-57a6-9ff0-f55dfcfeb160",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3691002005031184",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "喵神玥",
         "default": "cn"
       }
     },
