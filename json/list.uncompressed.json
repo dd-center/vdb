@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796496653
+    "timestamp": 1796497775
   },
   "vtbs": [
     {
@@ -98663,6 +98663,23 @@
       "name": {
         "extra": [],
         "cn": "柴崎连_Channel",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "65ef9c79-1a99-5aaf-87dd-e26789a934c3",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "700707",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "柴斯chase",
         "default": "cn"
       }
     },
