@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456385
+    "timestamp": 1796456542
   },
   "vtbs": [
     {
@@ -133139,6 +133139,25 @@
         "cn": "礼珀_LibRe",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "2def97b2-2b6b-5b61-8726-9232e3cdf5b4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706926099598251",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "礼言rina",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "20d07438-3656-57ac-939b-80962169a7ab",
