@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796451420
+    "timestamp": 1796451670
   },
   "vtbs": [
     {
@@ -131884,6 +131884,23 @@
       "name": {
         "extra": [],
         "cn": "眠铃Neruno",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "461aa922-61a0-5c82-8688-41b1f8946846",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546836690274307",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "眠音花恋Kalen",
         "default": "cn"
       }
     },
