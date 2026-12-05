@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450227
+    "timestamp": 1796450237
   },
   "vtbs": [
     {
@@ -154779,6 +154779,23 @@
       },
       "group": "9fbdaca0-7e23-551b-83ce-22c60b226c51",
       "group_name": "P.K.S"
+    },
+    {
+      "uuid": "73618b6d-205d-55ea-9e45-596a012e5f10",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546903119661721",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "莓音_Softer",
+        "default": "cn"
+      }
     },
     {
       "uuid": "4be11303-a0b7-50b2-add7-d71b6df0bf26",
