@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796497955
+    "timestamp": 1796502796
   },
   "vtbs": [
     {
@@ -51026,6 +51026,23 @@
       "group_name": "Tinsgoo-Project"
     },
     {
+      "uuid": "f8bf969c-71e2-539b-a4a2-1a8727ff63be",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "20368",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "塔罗_Thallo",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "ddc3174e-bb52-5118-b6a2-fd0ca88c3450",
       "type": "vtuber",
       "bot": false,
@@ -53029,6 +53046,23 @@
       "name": {
         "extra": [],
         "cn": "夕月Yuutuki",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "acbd5e4d-b2e2-5d1d-abb1-dda1da5ac491",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1651153399",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "夕禾Vesper",
         "default": "cn"
       }
     },
