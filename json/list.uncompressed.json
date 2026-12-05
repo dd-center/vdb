@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796457981
+    "timestamp": 1796458010
   },
   "vtbs": [
     {
@@ -75724,6 +75724,23 @@
       }
     },
     {
+      "uuid": "df567c2a-6420-5003-a0ef-43b479dc820f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546839068445594",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "御宅Otarin",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "a5c93927-4cac-579b-a8d5-2605c362c04e",
       "type": "vtuber",
       "bot": false,
@@ -104145,6 +104162,25 @@
         "default": "cn"
       },
       "group": "d160848c-6d4c-56f7-afa9-196abc2405f7"
+    },
+    {
+      "uuid": "493f1ce0-362d-55da-91e4-75ab00293418",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "661968348",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "樱田春春",
+        "default": "cn"
+      },
+      "group": "8d3239cd-4811-570e-a968-7c582e46ead0",
+      "group_name": "MZ次元"
     },
     {
       "uuid": "93935517-ae1e-53cc-941e-d2d2f6f8f81d",
