@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796454657
+    "timestamp": 1796454922
   },
   "vtbs": [
     {
@@ -76177,6 +76177,23 @@
       "name": {
         "extra": [],
         "cn": "心斎桥オクト",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "cf94f0f7-1a4b-5da1-bd29-c41f9c59c92f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706934383347842",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "心春Koharu",
         "default": "cn"
       }
     },
