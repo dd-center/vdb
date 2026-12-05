@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796479127
+    "timestamp": 1796480458
   },
   "vtbs": [
     {
@@ -153661,6 +153661,23 @@
       "name": {
         "extra": [],
         "cn": "若月桜奈Wakatsuki",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "e2898334-d07b-5903-96c8-39ba1d957114",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "8860404",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "若木相羊RomuLam",
         "default": "cn"
       }
     },
