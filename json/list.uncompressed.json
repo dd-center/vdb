@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796459348
+    "timestamp": 1796459383
   },
   "vtbs": [
     {
@@ -111411,6 +111411,23 @@
       "name": {
         "extra": [],
         "cn": "洛维娅Lovia",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "9370be32-7168-5b70-af99-8e6d6c8cb9b6",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546952480328126",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "洛缇YUI",
         "default": "cn"
       }
     },
