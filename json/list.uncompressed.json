@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464325
+    "timestamp": 1796464365
   },
   "vtbs": [
     {
@@ -24427,6 +24427,23 @@
       "name": {
         "extra": [],
         "cn": "丝塔莉",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "423ca5d4-164e-5f4d-82e4-058335131251",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546779356235807",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "丝瓜Uli",
         "default": "cn"
       }
     },
@@ -56310,6 +56327,23 @@
         "extra": [],
         "cn": "天狼呜噜噜",
         "jp": "天狼ウルル",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "acd0d2bf-0908-57c7-bc47-00fcc582b372",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "506966703",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "天理天梦_Amu",
         "default": "cn"
       }
     },
@@ -149433,6 +149467,23 @@
       }
     },
     {
+      "uuid": "f3562efc-a5ad-5280-af5d-a7887ed1899e",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707054791330791",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "芙尔莉安Official",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "57d471fd-e65f-5452-82e8-0b748ebcc834",
       "type": "vtuber",
       "bot": false,
@@ -149789,6 +149840,23 @@
       "name": {
         "extra": [],
         "cn": "芙蕾_Furei",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7a9f12af-1a66-5d3a-bda6-eebc81547f21",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706955984013503",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "芙蕾露雅_Fleurua",
         "default": "cn"
       }
     },
