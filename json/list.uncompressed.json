@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456551
+    "timestamp": 1796456580
   },
   "vtbs": [
     {
@@ -27660,7 +27660,9 @@
         "extra": [],
         "cn": "五月澪",
         "default": "cn"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "d2dd92cc-7aee-5162-b14d-58f0cadcfd1a",
@@ -64749,7 +64751,9 @@
         "extra": [],
         "cn": "小天才陌比",
         "default": "cn"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "c4ad8aeb-86c4-5d8b-b875-5ba286cd87b3",
@@ -73639,7 +73643,9 @@
         "extra": [],
         "CN": "库卡kuki",
         "default": "CN"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "318daa18-4127-5c4e-aad7-992beac26a08",
@@ -77864,6 +77870,23 @@
       "name": {
         "extra": [],
         "cn": "悠野Yono",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "29dc2ace-aa1b-5428-aba9-9112be55869c",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706974629791883",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "悠铃铃Yurin",
         "default": "cn"
       }
     },
@@ -87149,7 +87172,9 @@
         "extra": [],
         "cn": "星音sumi",
         "default": "cn"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "f2a50bd3-a3d8-5c49-ba0d-433fd737075c",
@@ -112884,7 +112909,9 @@
         "extra": [],
         "cn": "涧雪yuki",
         "default": "cn"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "07ea92be-674e-5f53-be7c-34b2e7d73ed5",
@@ -122337,7 +122364,9 @@
         "extra": [],
         "cn": "王稀饭-",
         "default": "cn"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "723b5b22-5ea2-54ac-9584-72c9cf92efa0",
@@ -145648,7 +145677,9 @@
         "extra": [],
         "cn": "翡柏Phober",
         "default": "cn"
-      }
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "4d397924-0f8d-510d-bf6a-b9c6bc0a694b",
@@ -152229,6 +152260,23 @@
       "name": {
         "extra": [],
         "cn": "苏糖",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "6d8df14d-30cd-5a39-9005-92142623dfd6",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3632316251375803",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "苏苏Su_唱见猛猛连",
         "default": "cn"
       }
     },
@@ -162723,6 +162771,25 @@
         "cn": "该用户已匿铭",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "f039aee2-b68a-507d-9bf1-ceef940a5218",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546973489596833",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "语希尔Yshira",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "858c9865-19e7-503a-a324-8d132da621a8",
@@ -175270,6 +175337,23 @@
       }
     },
     {
+      "uuid": "cfd3dc9f-4e3f-528a-9202-8f4e392e4921",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546679848470903",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "雪一Yuki",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "9117174c-dce7-596d-b5b3-cc048b4b6d4b",
       "type": "vtuber",
       "bot": false,
@@ -179059,6 +179143,25 @@
         "cn": "青鹅飞飞",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "f57a5476-ceb5-5376-95bf-cffbad3d5c26",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "149110230",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "靖咏忍宗",
+        "default": "cn"
+      },
+      "group": "7160ffcb-737e-5a07-b9c1-f130ff46cbee",
+      "group_name": "Re.Eden伊甸园"
     },
     {
       "uuid": "c1dd297e-49e8-568e-971f-0ba0f2b3ae6e",
