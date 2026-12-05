@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796491252
+    "timestamp": 1796491407
   },
   "vtbs": [
     {
@@ -96097,6 +96097,25 @@
         "cn": "林小可",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "e41a6323-2f2f-5d19-90a7-f09ba3b202ca",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "10318678",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "林希Rincy",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "01afd35f-b4b5-5f2d-84a4-55af6431f62a",
