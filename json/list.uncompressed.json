@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464909
+    "timestamp": 1796465181
   },
   "vtbs": [
     {
@@ -154220,6 +154220,23 @@
       "name": {
         "extra": [],
         "cn": "茗烟nyanya",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "5e8899d4-77d3-5217-9907-03acf47f930d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "226312168",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "茗茶羽纱Daphne",
         "default": "cn"
       }
     },
