@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796459383
+    "timestamp": 1796462584
   },
   "vtbs": [
     {
@@ -48399,6 +48399,23 @@
       "name": {
         "extra": [],
         "cn": "喵喵_oi",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "24091469-6812-54a7-b5ce-16ef4e107687",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "162825501",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "喵喵护士莉莉安",
         "default": "cn"
       }
     },
@@ -159053,6 +159070,23 @@
       "name": {
         "extra": [],
         "cn": "蔚蓝色山谷",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a02de529-b6fd-53d4-b5c5-5a147f6e6b04",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546969140104117",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "蔚蔚小拳拳",
         "default": "cn"
       }
     },
