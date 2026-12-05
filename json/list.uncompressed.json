@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464655
+    "timestamp": 1796464718
   },
   "vtbs": [
     {
@@ -102363,6 +102363,25 @@
         "cn": "梨绘_Rie",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "2817b03d-1a30-5560-8da2-25f6c74687ad",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546609434495292",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "梨绪Rio",
+        "default": "cn"
+      },
+      "group": "5074200f-7ef8-5480-920e-6c21f74cedd6",
+      "group_name": "幻想社Fantas1A"
     },
     {
       "uuid": "40f2ff0b-d3a2-5393-a3a1-0dbd89ea125c",
