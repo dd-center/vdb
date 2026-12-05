@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464433
+    "timestamp": 1796464479
   },
   "vtbs": [
     {
@@ -7704,6 +7704,24 @@
         "default": "en"
       },
       "group": "81d136a4-1fc0-590e-a041-fe5afffc7873"
+    },
+    {
+      "uuid": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "type": "group",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3494368205867483",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "NeoNova_Project",
+        "default": "cn"
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264"
     },
     {
       "uuid": "e44b6fb1-c993-5542-96d5-1430a080c9d5",
@@ -25058,7 +25076,9 @@
         "extra": [],
         "cn": "久爱薰Kaoru",
         "default": "cn"
-      }
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
     },
     {
       "uuid": "9fe8085a-4223-5122-a472-03397218b00a",
@@ -80151,7 +80171,9 @@
         "extra": [],
         "cn": "抱眠茸茸",
         "default": "cn"
-      }
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
     },
     {
       "uuid": "dcf55f11-6d76-5417-bb8c-007d62ac3837",
@@ -109731,6 +109753,25 @@
         "cn": "法弥拉",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "a8bb53f1-507f-58af-8da9-21f8654b6bd4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546854975342681",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "法缪Famyu",
+        "default": "cn"
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
     },
     {
       "uuid": "c0955e09-1c5e-5e49-8aba-2fcd04647260",
@@ -143113,6 +143154,25 @@
       }
     },
     {
+      "uuid": "0a8d4416-4c27-5648-ad08-71c1bf3bf7c0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546875877656634",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "绒一RoE",
+        "default": "cn"
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
+    },
+    {
       "uuid": "74b97bc3-0e4f-58d6-991c-fa9276ac2309",
       "type": "vtuber",
       "bot": false,
@@ -159188,6 +159248,25 @@
       }
     },
     {
+      "uuid": "ef2d497e-dba5-5742-839e-96a16de58c8d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546913810942321",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "蓝羽利兹",
+        "default": "cn"
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
+    },
+    {
       "uuid": "2d6e1480-836f-53be-ab25-3fa63ffab35b",
       "type": "vtuber",
       "bot": false,
@@ -166416,6 +166495,25 @@
       "group_name": "虚研学园"
     },
     {
+      "uuid": "2dddb7ec-1327-530d-adb5-70f9d8512a99",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706966109063397",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "路安Aether",
+        "default": "cn"
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
+    },
+    {
       "uuid": "ba50b461-637f-5406-ba59-8ab802055047",
       "type": "vtuber",
       "bot": false,
@@ -171542,7 +171640,9 @@
         "extra": [],
         "cn": "铃鹿卷卷",
         "default": "cn"
-      }
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
     },
     {
       "uuid": "54e0199c-1415-5012-ad76-dc79fdd7417e",
@@ -187686,6 +187786,25 @@
         "cn": "黑日鱼鱼子",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "45864f4b-c631-5f44-b1f5-714a89b9df0c",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706990882720351",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "黑星露露亚",
+        "default": "cn"
+      },
+      "group": "5be36773-373a-5a6f-9cda-3baf03e66264",
+      "group_name": "NeoNova_Project"
     },
     {
       "uuid": "3ef57979-8f45-5364-b1fb-d828a0c1cff3",
