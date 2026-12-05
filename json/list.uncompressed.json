@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796450038
+    "timestamp": 1796450063
   },
   "vtbs": [
     {
@@ -95306,6 +95306,25 @@
         "en": "Lynn",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "3a63b60e-2b54-5c83-9dca-fbd92a73a6d3",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690982660901802",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "林粟月sky",
+        "default": "cn"
+      },
+      "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
+      "group_name": "GravityS Project"
     },
     {
       "uuid": "8985748a-a016-57b6-bb3f-b1cdbeb404be",
