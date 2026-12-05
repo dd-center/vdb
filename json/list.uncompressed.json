@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796458035
+    "timestamp": 1796458308
   },
   "vtbs": [
     {
@@ -49939,6 +49939,23 @@
       "name": {
         "extra": [],
         "cn": "园雅Yua",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "ec90d8aa-a333-5ab5-842a-e49a8cec4806",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546862418135817",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "困噩",
         "default": "cn"
       }
     },
