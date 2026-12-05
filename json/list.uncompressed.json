@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796464479
+    "timestamp": 1796464532
   },
   "vtbs": [
     {
@@ -131884,6 +131884,23 @@
       "name": {
         "extra": [],
         "cn": "直归子Chokkiko",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "b301602b-efb3-5fde-8225-36ad22abcef7",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "35300611",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "相对省略",
         "default": "cn"
       }
     },
