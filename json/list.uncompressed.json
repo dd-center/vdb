@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796449739
+    "timestamp": 1796449777
   },
   "vtbs": [
     {
@@ -30398,6 +30398,23 @@
       "name": {
         "extra": [],
         "cn": "优优酱yomi",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "6e6842e3-da35-5e7f-9fcc-4c01bff1599c",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1140515820",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "优姬在睡觉",
         "default": "cn"
       }
     },
