@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796456999
+    "timestamp": 1796457043
   },
   "vtbs": [
     {
@@ -35562,6 +35562,23 @@
       "name": {
         "extra": [],
         "cn": "冰柒灵_er",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "e2f866a0-2b56-5554-857c-3b313f5bf6a0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "591782742",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "冰橘真不冰",
         "default": "cn"
       }
     },
@@ -156755,6 +156772,23 @@
         "default": "cn"
       },
       "group": "11361482-308d-5313-8597-96d3d8d7170a"
+    },
+    {
+      "uuid": "dd785950-14da-5f19-a237-cd586a66a699",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "295212657",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "萌萌鳐Manta",
+        "default": "cn"
+      }
     },
     {
       "uuid": "0a6bd8bb-14be-5ac4-8e63-a4e0e16c4979",
