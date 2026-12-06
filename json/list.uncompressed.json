@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796522548
+    "timestamp": 1796522649
   },
   "vtbs": [
     {
@@ -67888,6 +67888,23 @@
       "name": {
         "extra": [],
         "cn": "小软睡醒了吗",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "605ab803-f866-52a8-b4ce-e017bfbd6695",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546924919557088",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小辺_Daox",
         "default": "cn"
       }
     },
