@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796523655
+    "timestamp": 1796527357
   },
   "vtbs": [
     {
@@ -30477,6 +30477,24 @@
       "name": {
         "extra": [],
         "cn": "伍尔夫拉姆_official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "25b6406c-b8d4-55c3-80e0-c47b295a2b76",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1442974739",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "伍英华",
+        "en": "QuartZy_FiVe",
         "default": "cn"
       }
     },
