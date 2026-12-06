@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796555812
+    "timestamp": 1796556639
   },
   "vtbs": [
     {
@@ -55,6 +55,23 @@
         "extra": [],
         "cn": "--晴朗蓝--",
         "default": "cn"
+      }
+    },
+    {
+      "uuid": "25854b91-0b6f-55bb-af74-a935acb21efc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546948980181286",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "en": "-Emana-",
+        "default": "en"
       }
     },
     {
