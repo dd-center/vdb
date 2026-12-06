@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796565877
+    "timestamp": 1796569248
   },
   "vtbs": [
     {
@@ -127769,6 +127769,23 @@
       "name": {
         "extra": [],
         "cn": "神秘の发发",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7788bb77-f5ee-5035-bb70-6c7d8c63538d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "312103066",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "神秘猪脚Fan",
         "default": "cn"
       }
     },
