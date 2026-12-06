@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796554018
+    "timestamp": 1796555073
   },
   "vtbs": [
     {
@@ -175154,6 +175154,23 @@
       "name": {
         "extra": [],
         "cn": "鹹魚_saltfish",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "78dd2a36-12f8-5d28-9e11-307d7b44d9ee",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "315888997",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "鹿上コリ",
         "default": "cn"
       }
     },
