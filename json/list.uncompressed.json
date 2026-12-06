@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796545739
+    "timestamp": 1796545809
   },
   "vtbs": [
     {
@@ -65858,6 +65858,23 @@
       "name": {
         "extra": [],
         "cn": "山兔YamaUsagi",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "3a0dd55f-0f14-583e-8ee7-b7a31cf81222",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546779075218372",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "山吹雪_Yuki",
         "default": "cn"
       }
     },
