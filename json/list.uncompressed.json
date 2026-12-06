@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796582471
+    "timestamp": 1796583136
   },
   "vtbs": [
     {
@@ -95855,6 +95855,23 @@
       "name": {
         "extra": [],
         "cn": "梓虞崽崽",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "b5639836-d602-568c-a3ed-de2ef2b938df",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546584662935958",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "梦の音伶",
         "default": "cn"
       }
     },
