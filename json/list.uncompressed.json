@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796564171
+    "timestamp": 1796564206
   },
   "vtbs": [
     {
@@ -83209,6 +83209,25 @@
         "cn": "春鱼Sakana",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "bac8b6e3-14be-56fe-929d-cb0d4d2858a0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "473356184",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "CN": "春鹤穗也",
+        "default": "CN"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
     },
     {
       "uuid": "05b3fc29-64cd-5655-9b45-3700d4af8ad0",
