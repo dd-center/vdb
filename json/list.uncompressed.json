@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796535377
+    "timestamp": 1796535404
   },
   "vtbs": [
     {
@@ -176446,6 +176446,23 @@
       },
       "group": "3056975b-305b-54cd-b28c-0e005b612a5a",
       "group_name": "hOuOu_Project"
+    },
+    {
+      "uuid": "dfed2d5d-8a0c-5b3e-98bc-3eabcf927a16",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707041522649598",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "雅克琳娜Yaklina",
+        "default": "cn"
+      }
     },
     {
       "uuid": "9a5afc73-67da-5917-a05a-9e255c11051b",
