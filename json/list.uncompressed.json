@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796583136
+    "timestamp": 1796591397
   },
   "vtbs": [
     {
@@ -34778,6 +34778,23 @@
       "name": {
         "extra": [],
         "cn": "凛可_Channel",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "810e5b50-b59d-580e-bc7e-b0ff63b7b3d5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546887953058423",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "凛可_Rinko",
         "default": "cn"
       }
     },
