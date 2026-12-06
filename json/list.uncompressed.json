@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796569417
+    "timestamp": 1796569669
   },
   "vtbs": [
     {
@@ -31106,6 +31106,23 @@
       "name": {
         "extra": [],
         "cn": "光影灰音丶",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "da7910c3-0b49-5b6b-a876-3c6368864d6a",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690982268734228",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "光汐Koki",
         "default": "cn"
       }
     },
