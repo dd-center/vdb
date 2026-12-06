@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796565662
+    "timestamp": 1796565877
   },
   "vtbs": [
     {
@@ -62912,6 +62912,23 @@
       "name": {
         "extra": [],
         "cn": "小沢可可",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a92d7e55-fdfc-57a9-aef4-457a9cc1e6bc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546557165078783",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小泥Qnini",
         "default": "cn"
       }
     },
