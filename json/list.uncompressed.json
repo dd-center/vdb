@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796543244
+    "timestamp": 1796543971
   },
   "vtbs": [
     {
@@ -154663,6 +154663,23 @@
       "name": {
         "extra": [],
         "cn": "谷鳴音子",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "3a320e2e-d548-512c-88d8-b8bb18502122",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1697096262",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "豆丁",
         "default": "cn"
       }
     },
