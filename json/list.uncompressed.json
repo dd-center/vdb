@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796556726
+    "timestamp": 1796556973
   },
   "vtbs": [
     {
@@ -22145,6 +22145,23 @@
       "name": {
         "extra": [],
         "cn": "三千院果",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "70e49fe1-3472-5d64-a1a8-07d889b9914b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "343944024",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "三叶咕",
         "default": "cn"
       }
     },
