@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796569377
+    "timestamp": 1796569417
   },
   "vtbs": [
     {
@@ -57893,6 +57893,23 @@
       "name": {
         "extra": [],
         "cn": "婳渊ovo",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "fe101c5f-940b-5080-ac7a-b681399d7eae",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546900861028968",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "媛媛Angel_",
         "default": "cn"
       }
     },
@@ -139028,6 +139045,23 @@
       "name": {
         "extra": [],
         "cn": "脑憨憨没有心",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "48925d58-a57b-5daf-bb91-5b8877a2f210",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "341130820",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "腈珏Official",
         "default": "cn"
       }
     },
