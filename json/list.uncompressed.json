@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796564796
+    "timestamp": 1796564995
   },
   "vtbs": [
     {
@@ -169473,6 +169473,23 @@
       "name": {
         "extra": [],
         "cn": "露馅er",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "9cc34db8-8613-5937-ae9c-adcb6b1b21e2",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "317302",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "霾子提不起劲",
         "default": "cn"
       }
     },
