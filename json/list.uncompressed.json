@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796556973
+    "timestamp": 1796557505
   },
   "vtbs": [
     {
@@ -37573,6 +37573,23 @@
       "name": {
         "extra": [],
         "cn": "千夜涟len",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a4126fc5-dd95-5b30-aea5-5a73df81f4f4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706995173492834",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "千夜澪mio",
         "default": "cn"
       }
     },
@@ -83776,6 +83793,23 @@
       },
       "group": "d7af6703-ed00-53bf-aa46-0d5cf679925b",
       "group_name": "虚研社"
+    },
+    {
+      "uuid": "ec9dd692-dbc6-5924-b864-b3fcc39525b9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3494372991568491",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "昼眠moon",
+        "default": "cn"
+      }
     },
     {
       "uuid": "c7cdadaf-afaf-53a6-9a88-8ee62070afcb",
