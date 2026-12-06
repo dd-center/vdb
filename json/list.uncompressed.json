@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796527471
+    "timestamp": 1796535377
   },
   "vtbs": [
     {
@@ -175260,6 +175260,23 @@
       "name": {
         "extra": [],
         "cn": "阿芙罗拉Lola",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "092d1df5-aaaf-5f21-9d5b-91ecb3b6a267",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546826619750413",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "阿芜Awo",
         "default": "cn"
       }
     },
