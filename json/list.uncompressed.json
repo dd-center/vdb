@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796527357
+    "timestamp": 1796527471
   },
   "vtbs": [
     {
@@ -103762,6 +103762,23 @@
       "name": {
         "extra": [],
         "cn": "椰可_Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "44c7e10c-1e29-5545-be60-43ebff35d47a",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "242173295",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "椰夏甲醇CocoMetha",
         "default": "cn"
       }
     },
