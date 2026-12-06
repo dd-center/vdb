@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796570027
+    "timestamp": 1796572114
   },
   "vtbs": [
     {
@@ -13821,7 +13821,7 @@
     },
     {
       "uuid": "809f2058-1687-5c62-a21b-cd8804036140",
-      "type": "vtuber",
+      "type": "group",
       "bot": false,
       "accounts": [
         {
@@ -13842,11 +13842,10 @@
       ],
       "name": {
         "extra": [],
-        "jp": "hololive DEV_IS FLOW GLOW",
-        "default": "jp"
+        "en": "hololive FLOW GLOW",
+        "default": "en"
       },
-      "group": "40e82f4e-40d8-539c-87c8-ed17c6ea519f",
-      "group_name": "Hololive"
+      "group": "809f2058-1687-5c62-a21b-cd8804036140"
     },
     {
       "uuid": "e676afdc-edb5-5ab3-955e-09d9dbc6ee56",
@@ -100446,8 +100445,8 @@
         "cn": "水宫枢",
         "default": "jp"
       },
-      "group": "40e82f4e-40d8-539c-87c8-ed17c6ea519f",
-      "group_name": "Hololive"
+      "group": "809f2058-1687-5c62-a21b-cd8804036140",
+      "group_name": "hololive DEV_IS FLOW GLOW"
     },
     {
       "uuid": "dd1ee536-5b2b-5fb7-8cb1-9eea667f15ad",
