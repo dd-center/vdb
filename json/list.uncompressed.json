@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796564493
+    "timestamp": 1796564796
   },
   "vtbs": [
     {
@@ -104509,6 +104509,23 @@
       "name": {
         "extra": [],
         "cn": "泥泥丸子_Konnie",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7f1e62c1-0b99-5553-afa1-65bb5a458bd2",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "13870932",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "泪弦Leixian",
         "default": "cn"
       }
     },
