@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796523544
+    "timestamp": 1796523655
   },
   "vtbs": [
     {
@@ -108555,6 +108555,23 @@
       "name": {
         "extra": [],
         "cn": "江阿鲤",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "04bf3b06-0e7f-599a-a087-9d00f0149bd2",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "22427085",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "江麟儿",
         "default": "cn"
       }
     },
