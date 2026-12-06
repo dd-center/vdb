@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796522649
+    "timestamp": 1796522719
   },
   "vtbs": [
     {
@@ -178949,6 +178949,23 @@
       "name": {
         "extra": [],
         "cn": "雾原伊蔓Iman",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "763d923b-1826-5b3a-842c-73d7c79e1c10",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546963599428154",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "雾坂留",
         "default": "cn"
       }
     },
