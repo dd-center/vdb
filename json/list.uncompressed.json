@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796542844
+    "timestamp": 1796543244
   },
   "vtbs": [
     {
@@ -2433,6 +2433,23 @@
         "default": "cn"
       },
       "group": "e67fb222-1c4e-5f19-84da-9e8beba2c365"
+    },
+    {
+      "uuid": "640817f1-53bc-5ddb-a5dd-8bd7ebcb76a5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546701824526632",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Chaos卡奥斯nya",
+        "default": "cn"
+      }
     },
     {
       "uuid": "5a8bfbdd-a538-514a-b0ed-825161508480",
