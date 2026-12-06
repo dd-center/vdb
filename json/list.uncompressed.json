@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796564433
+    "timestamp": 1796564493
   },
   "vtbs": [
     {
@@ -140868,6 +140868,25 @@
         "cn": "芙光Hikari",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "8aa61116-9822-54d1-ac23-dbbb17ef97c5",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "8384589",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "芙内巫斯Rlyeh",
+        "default": "cn"
+      },
+      "group": "6632237b-4675-5fe6-b8e5-96d3b89e8d83",
+      "group_name": "圣魔社SeiMa"
     },
     {
       "uuid": "4a9a1a6f-1b27-5c6f-886c-dddd780cf051",
