@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796538036
+    "timestamp": 1796538885
   },
   "vtbs": [
     {
@@ -145178,6 +145178,23 @@
       },
       "group": "3dfee54e-d852-5781-b361-5b71c3d16b84",
       "group_name": "GravityS Project"
+    },
+    {
+      "uuid": "8b8701c5-4724-53a2-b7c3-ef641e0ec0bb",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "871266",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "茶央Chaou",
+        "default": "cn"
+      }
     },
     {
       "uuid": "4e6b6aa2-beaf-5c1d-acc2-9e784396cd8c",
