@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796502796
+    "timestamp": 1796522548
   },
   "vtbs": [
     {
@@ -156835,23 +156835,6 @@
       }
     },
     {
-      "uuid": "471919dc-34e4-5b33-9fdd-f0842b9b1b58",
-      "type": "vtuber",
-      "bot": false,
-      "accounts": [
-        {
-          "id": "237283012",
-          "type": "official",
-          "platform": "bilibili"
-        }
-      ],
-      "name": {
-        "extra": [],
-        "cn": "莫攸mokyo",
-        "default": "cn"
-      }
-    },
-    {
       "uuid": "3bf521b3-e255-5ae5-a943-9de85941c189",
       "type": "vtuber",
       "bot": false,
@@ -169251,6 +169234,23 @@
       "name": {
         "extra": [],
         "cn": "那奇Nagi",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f46591cd-3b70-5c29-a5af-09c468fe80b2",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "237283012",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "邦霓娅bunnia",
         "default": "cn"
       }
     },
