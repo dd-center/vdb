@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796563560
+    "timestamp": 1796563648
   },
   "vtbs": [
     {
@@ -150015,6 +150015,25 @@
         "cn": "蓝川晴仁没有Channel",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "266bdeb4-1c79-5536-a293-efbcff11619f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3493107939150057",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "CN": "蓝布拉Lambra",
+        "default": "CN"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
     },
     {
       "uuid": "0b5be858-523a-581d-b866-d182ddfa4e26",
