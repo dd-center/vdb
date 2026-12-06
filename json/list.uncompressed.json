@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796564315
+    "timestamp": 1796564433
   },
   "vtbs": [
     {
@@ -146965,6 +146965,23 @@
       },
       "group": "cc1ed03e-7840-5738-83b7-b637c02b00fe",
       "group_name": "南十字星project"
+    },
+    {
+      "uuid": "cce6de2b-96ff-5300-b17b-d228fc436c04",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690983613008060",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "莓可Miico",
+        "default": "cn"
+      }
     },
     {
       "uuid": "9703a560-9d59-5c3c-8acf-8db184bd0e49",
