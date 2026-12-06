@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796555073
+    "timestamp": 1796555812
   },
   "vtbs": [
     {
@@ -44624,6 +44624,23 @@
       "name": {
         "extra": [],
         "cn": "哆啦不炸毛",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "5b8b8a30-d903-58fa-ba99-1e4d77fdd3aa",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "28184403",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "哆栗dori",
         "default": "cn"
       }
     },
