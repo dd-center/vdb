@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796538885
+    "timestamp": 1796539078
   },
   "vtbs": [
     {
@@ -136638,6 +136638,45 @@
       "name": {
         "extra": [],
         "cn": "罗娅莉莉",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "2e003bb9-91d7-5dd6-9517-0f1f5c2a031b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546879948229470",
+          "type": "official",
+          "platform": "bilibili"
+        },
+        {
+          "id": "Lumin612",
+          "type": "official",
+          "platform": "youtubeAt"
+        },
+        {
+          "id": "lumin0612",
+          "type": "official",
+          "platform": "tiktok"
+        },
+        {
+          "id": "http://chzzk.id/lumin",
+          "type": "official",
+          "platform": "other"
+        },
+        {
+          "id": " https://cafe.naver.com/lumin612",
+          "type": "official",
+          "platform": "other"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "罗旼_Official",
+        "en": "Lumin",
+        "kr": "루민 ",
         "default": "cn"
       }
     },
