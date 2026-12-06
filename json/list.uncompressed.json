@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796572717
+    "timestamp": 1796573896
   },
   "vtbs": [
     {
@@ -681,6 +681,23 @@
       "name": {
         "extra": [],
         "cn": "辞月Yotsuki",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a035e768-1908-5023-8aab-c3060b10ff58",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3690988065262237",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "70_Kirin",
         "default": "cn"
       }
     },
