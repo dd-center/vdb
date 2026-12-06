@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796545809
+    "timestamp": 1796554018
   },
   "vtbs": [
     {
@@ -12247,6 +12247,24 @@
         "default": "cn"
       },
       "group": "f49e8e3e-0dc9-5125-81c6-5c8d6c497f94"
+    },
+    {
+      "uuid": "43d4b803-ee4c-527e-a5e0-974423b930f6",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "10715075",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "謠",
+        "en": "RUMA",
+        "default": "cn"
+      }
     },
     {
       "uuid": "5280b301-0300-5d11-a4dc-479183202f77",
