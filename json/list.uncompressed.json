@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796545552
+    "timestamp": 1796545739
   },
   "vtbs": [
     {
@@ -162924,6 +162924,23 @@
       "name": {
         "extra": [],
         "cn": "阿卡莉Akari",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "8dc22bc0-67e7-5553-a9d8-49c758c7b308",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1282675126",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "阿卡诺娅QiuQ",
         "default": "cn"
       }
     },
