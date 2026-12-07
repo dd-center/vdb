@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796646997
+    "timestamp": 1796655437
   },
   "vtbs": [
     {
@@ -99725,6 +99725,23 @@
       "name": {
         "extra": [],
         "cn": "檀玖tan",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "34e93f7d-16fd-5007-adb6-4a04a0f679b1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3537117665822938",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "檀茶不是流浪猫",
         "default": "cn"
       }
     },
