@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796630121
+    "timestamp": 1796641761
   },
   "vtbs": [
     {
@@ -146004,6 +146004,23 @@
       },
       "group": "30f0a6c7-e49d-56b9-8dd9-60bf6539212b",
       "group_name": "V_G研究所"
+    },
+    {
+      "uuid": "7770f50b-cca8-5acd-b060-f00ac53881f8",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546654194010978",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "茶茶大王丶",
+        "default": "cn"
+      }
     },
     {
       "uuid": "c24e844b-2e6b-58e1-a3c1-ec7673e0262e",
