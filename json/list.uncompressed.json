@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796641761
+    "timestamp": 1796646997
   },
   "vtbs": [
     {
@@ -53137,6 +53137,23 @@
       "name": {
         "extra": [],
         "cn": "天天Ame",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7701a973-0f3d-559b-a5ce-4b77c362decd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546939301825304",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "天天开心の冰糖酱",
         "default": "cn"
       }
     },
