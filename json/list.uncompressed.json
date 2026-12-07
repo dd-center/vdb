@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796621046
+    "timestamp": 1796625052
   },
   "vtbs": [
     {
@@ -30917,6 +30917,23 @@
       },
       "group": "53ad5ef0-5125-56c0-99c1-8c4352b7afbe",
       "group_name": "无次元PROJECT"
+    },
+    {
+      "uuid": "5ed99644-cdce-57e5-98f0-5557cde41859",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "73283161",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "元宝io_official",
+        "default": "cn"
+      }
     },
     {
       "uuid": "97fd982d-1582-5eb4-b277-4504d56e6de3",
