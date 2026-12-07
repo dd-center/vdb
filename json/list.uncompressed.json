@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796591397
+    "timestamp": 1796607001
   },
   "vtbs": [
     {
@@ -69218,6 +69218,25 @@
         "cn": "年熙Hazelotte",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "29a89067-40cb-5538-81ec-5fedfb203fa7",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "25374654",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "年糕一天睡229小时",
+        "default": "cn"
+      },
+      "group": "cb8f50eb-2127-5a65-acef-df8ebe3743a4",
+      "group_name": "纸片人计划"
     },
     {
       "uuid": "c91fbeff-c3f5-562e-8b90-bfe616f43c01",
