@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796660326
+    "timestamp": 1796662204
   },
   "vtbs": [
     {
@@ -178803,6 +178803,23 @@
       "name": {
         "extra": [],
         "cn": "龙灵子Chris",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "9e8df49e-5729-5db5-912f-8785c427f018",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706946479721217",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "龙瓷_",
         "default": "cn"
       }
     },
