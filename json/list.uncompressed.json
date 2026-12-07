@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796662204
+    "timestamp": 1796663790
   },
   "vtbs": [
     {
@@ -55530,6 +55530,23 @@
       "name": {
         "extra": [],
         "cn": "奏Kanade_Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "65424c90-5baf-5462-84fa-14cae9d4f823",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "481742060",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "奏和Kanowa",
         "default": "cn"
       }
     },
