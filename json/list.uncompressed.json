@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796620919
+    "timestamp": 1796621046
   },
   "vtbs": [
     {
@@ -48428,6 +48428,23 @@
       "name": {
         "extra": [],
         "cn": "塔塔_Tasia",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "e42e0983-7176-501f-bf5b-477e415a535b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546391257286663",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "塔塔开Taki",
         "default": "cn"
       }
     },
