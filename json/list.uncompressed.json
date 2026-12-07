@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796607001
+    "timestamp": 1796607699
   },
   "vtbs": [
     {
@@ -170631,6 +170631,23 @@
       "name": {
         "extra": [],
         "cn": "音無来未Official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "46e3dc53-32f0-5ed1-9997-5ae871b94657",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "360185852",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "音無詩千弥",
         "default": "cn"
       }
     },
