@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796655437
+    "timestamp": 1796660326
   },
   "vtbs": [
     {
@@ -50758,6 +50758,23 @@
       }
     },
     {
+      "uuid": "74e37611-e8dd-5ced-83ec-77e717dd07d8",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "15453476",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "多多大馍王",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "71ab3c75-271d-56fe-96e8-87355588e300",
       "type": "vtuber",
       "bot": false,
@@ -83227,6 +83244,26 @@
         "cn": "春水_星星星瓷XICI",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "c2869207-2b8d-5f1e-a64c-a39b34ddf5fb",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546959207991817",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "CN": "春爱",
+        "en": "Fuji",
+        "default": "CN"
+      },
+      "group": "7160ffcb-737e-5a07-b9c1-f130ff46cbee",
+      "group_name": "Re.Eden伊甸园"
     },
     {
       "uuid": "1dfd5ffe-210b-541d-9bb4-8dda107945a5",
