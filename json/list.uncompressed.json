@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796607699
+    "timestamp": 1796607751
   },
   "vtbs": [
     {
@@ -170977,6 +170977,23 @@
       },
       "group": "0c0c81b5-fc69-5ee9-a2cb-f77fb303b682",
       "group_name": "雨林社"
+    },
+    {
+      "uuid": "6a19d342-4521-5a4f-b226-6d1e22e2a9bd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "6129393",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "顾俟不咕咕",
+        "default": "cn"
+      }
     },
     {
       "uuid": "d8af3fab-294c-5561-9de6-f2e97c2b7062",
