@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796625052
+    "timestamp": 1796630121
   },
   "vtbs": [
     {
@@ -49564,6 +49564,25 @@
       }
     },
     {
+      "uuid": "417357f8-5877-5fac-ae73-fdce4d88c286",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546853792549678",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "夏川心爱Cocoa",
+        "default": "cn"
+      },
+      "group": "81bdaeaa-2221-5ef7-a52f-aac975443377",
+      "group_name": "银河跃迁PHG(本社)"
+    },
+    {
       "uuid": "b44e0490-8f78-5f15-880b-8ce67a2182d2",
       "type": "vtuber",
       "bot": false,
@@ -83273,6 +83292,25 @@
       },
       "group": "d7af6703-ed00-53bf-aa46-0d5cf679925b",
       "group_name": "虚研社"
+    },
+    {
+      "uuid": "8025c366-9539-568a-87fd-33973e3b8389",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546845330541044",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "春野未花Mika",
+        "default": "cn"
+      },
+      "group": "81bdaeaa-2221-5ef7-a52f-aac975443377",
+      "group_name": "银河跃迁PHG(本社)"
     },
     {
       "uuid": "e789fd47-c135-5704-816e-ae5265263102",
