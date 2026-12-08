@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796732880
+    "timestamp": 1796733008
   },
   "vtbs": [
     {
@@ -62932,6 +62932,23 @@
       },
       "group": "eef5fb94-75dc-532d-82c8-8c6e78457ed9",
       "group_name": "四季神社"
+    },
+    {
+      "uuid": "ac63b11d-2163-5e5d-a71a-fcf9e8f8990f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546935673752175",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小椿遥",
+        "default": "cn"
+      }
     },
     {
       "uuid": "da61a966-4658-54ec-b590-51d62fea1433",
