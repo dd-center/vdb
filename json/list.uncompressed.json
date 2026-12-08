@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796738187
+    "timestamp": 1796743168
   },
   "vtbs": [
     {
@@ -31490,6 +31490,23 @@
       }
     },
     {
+      "uuid": "32e4ec89-8768-5985-8b9f-e0a87904e8a4",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "396229739",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "-克莱因klein-",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "320a31fc-e9eb-5bf0-a2fa-3dcde4723312",
       "type": "vtuber",
       "bot": false,
@@ -53683,6 +53700,23 @@
       "name": {
         "extra": [],
         "cn": "天气阿准official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "52df06c9-13a1-504f-a67c-c41890a4d0fc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "424010371",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "天河Archer",
         "default": "cn"
       }
     },
