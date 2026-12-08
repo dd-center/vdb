@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796736279
+    "timestamp": 1796736347
   },
   "vtbs": [
     {
@@ -122750,6 +122750,25 @@
         "cn": "白绀-doctor",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "64761551-558c-5c27-bedb-c3be13233884",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546611030427892",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "白绎yiyi",
+        "default": "cn"
+      },
+      "group": "6632237b-4675-5fe6-b8e5-96d3b89e8d83",
+      "group_name": "圣魔社SeiMa"
     },
     {
       "uuid": "7e728b30-7276-58e8-9a0e-935dd16cbb75",
