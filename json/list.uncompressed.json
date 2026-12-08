@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796712068
+    "timestamp": 1796732880
   },
   "vtbs": [
     {
@@ -78560,6 +78560,23 @@
       "name": {
         "extra": [],
         "cn": "早风岚岚",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "fe4d2c97-446c-5a5c-9b1f-c5f5c729c9af",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "25727473",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "早鹿_Hayashika",
         "default": "cn"
       }
     },
