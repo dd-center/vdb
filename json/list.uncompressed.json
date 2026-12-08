@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796693975
+    "timestamp": 1796706877
   },
   "vtbs": [
     {
@@ -43026,6 +43026,23 @@
         "jp": "君野りるる_Official",
         "cn": "君野莉露露",
         "default": "jp"
+      }
+    },
+    {
+      "uuid": "55dda00f-92a2-5b15-a119-d9d45eb32ceb",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546967711943022",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "吟星Lucky",
+        "default": "cn"
       }
     },
     {
