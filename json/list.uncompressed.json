@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796679264
+    "timestamp": 1796693975
   },
   "vtbs": [
     {
@@ -66043,6 +66043,23 @@
       "name": {
         "extra": [],
         "cn": "屁屁桃も",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "79197a9d-f1fb-5ba2-9153-45dcd699ac67",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "397723685",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "屁桃夹子-",
         "default": "cn"
       }
     },
