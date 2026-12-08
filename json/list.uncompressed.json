@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796733008
+    "timestamp": 1796733113
   },
   "vtbs": [
     {
@@ -102368,23 +102368,6 @@
       }
     },
     {
-      "uuid": "a786baa0-0eba-51da-9f5b-811d0ed83052",
-      "type": "vtuber",
-      "bot": false,
-      "accounts": [
-        {
-          "id": "324884920",
-          "type": "official",
-          "platform": "bilibili"
-        }
-      ],
-      "name": {
-        "extra": [],
-        "cn": "江壹纯",
-        "default": "cn"
-      }
-    },
-    {
       "uuid": "810b9574-0934-5dfa-a2c0-ef146be74bc5",
       "type": "vtuber",
       "bot": false,
@@ -102398,6 +102381,23 @@
       "name": {
         "extra": [],
         "cn": "江夫人_KWKmia",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "52bb5a22-81fd-5205-addb-d1743c78f72a",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "324884920",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "江小纯o",
         "default": "cn"
       }
     },
