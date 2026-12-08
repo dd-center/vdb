@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796706877
+    "timestamp": 1796706957
   },
   "vtbs": [
     {
@@ -33916,6 +33916,23 @@
       "name": {
         "extra": [],
         "cn": "冬雪もも_shy",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "fd3224ec-4ceb-5d84-950a-3b0cce2d3c4a",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707024510552805",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "冬雾_kiri",
         "default": "cn"
       }
     },
