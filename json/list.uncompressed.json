@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796736738
+    "timestamp": 1796738187
   },
   "vtbs": [
     {
@@ -41477,6 +41477,23 @@
       },
       "group": "fb7977c3-8198-5021-a136-3c8de14290f7",
       "group_name": "猫邮社"
+    },
+    {
+      "uuid": "65a37e33-09bf-5cb4-bf25-e3c1e87bc244",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707051519773437",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "可优米Kiyomi",
+        "default": "cn"
+      }
     },
     {
       "uuid": "2d1688f1-019a-5169-85b0-8860039a1e84",
