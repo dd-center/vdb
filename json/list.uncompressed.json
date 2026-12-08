@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796736058
+    "timestamp": 1796736279
   },
   "vtbs": [
     {
@@ -41371,6 +41371,23 @@
       "name": {
         "extra": [],
         "cn": "叫我小悠就好了",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "309f5cbb-27e8-5a6f-99fa-236369042731",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "308688486",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "叫我默默酱",
         "default": "cn"
       }
     },
@@ -178409,23 +178426,6 @@
       "name": {
         "extra": [],
         "cn": "默磷",
-        "default": "cn"
-      }
-    },
-    {
-      "uuid": "cf2b764d-a869-51e6-b5e9-4b69ecfe3f6f",
-      "type": "vtuber",
-      "bot": false,
-      "accounts": [
-        {
-          "id": "308688486",
-          "type": "official",
-          "platform": "bilibili"
-        }
-      ],
-      "name": {
-        "extra": [],
-        "cn": "默默",
         "default": "cn"
       }
     },
