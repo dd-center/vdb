@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796788181
+    "timestamp": 1796791670
   },
   "vtbs": [
     {
@@ -49139,6 +49139,23 @@
       "name": {
         "extra": [],
         "cn": "墨灵吃饱饱",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "9080d662-6c75-595c-b7e2-bd01697554ce",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1007461382",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "墨狼梦蝶loup",
         "default": "cn"
       }
     },
