@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796843036
+    "timestamp": 1796843179
   },
   "vtbs": [
     {
@@ -154490,6 +154490,23 @@
       "name": {
         "extra": [],
         "cn": "言魚不爱吃鱼",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c6c7a3e5-a7e9-566b-86f1-a11a25dc4421",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706970047514816",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "許知漫Singer",
         "default": "cn"
       }
     },
