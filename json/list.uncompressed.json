@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796813105
+    "timestamp": 1796813426
   },
   "vtbs": [
     {
@@ -136448,6 +136448,24 @@
       "name": {
         "extra": [],
         "cn": "绮锂",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "9c290812-f6d6-5a72-a610-dd51b26e3fe6",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546948806117838",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "绯世璃",
+        "en": "hiyori",
         "default": "cn"
       }
     },
