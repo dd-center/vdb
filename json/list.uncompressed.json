@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796788057
+    "timestamp": 1796788181
   },
   "vtbs": [
     {
@@ -61206,6 +61206,24 @@
       "name": {
         "extra": [],
         "cn": "小u",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f9624ef9-3824-560c-be00-1cce6feda32e",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706959836482128",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "小七咪",
+        "en": "nanami",
         "default": "cn"
       }
     },
