@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796829388
+    "timestamp": 1796829980
   },
   "vtbs": [
     {
@@ -59700,6 +59700,25 @@
         "cn": "安思妮妮",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "91110ee8-dd41-5917-873f-9a8d565d76b1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1069023479",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "安提可Antique",
+        "default": "cn"
+      },
+      "group": "bf741674-6d02-574e-b862-a404fdb6d6dc",
+      "group_name": "MiosLive"
     },
     {
       "uuid": "c440b6e4-0836-5001-9f6e-240523010c03",
