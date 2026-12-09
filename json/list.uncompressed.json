@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796813539
+    "timestamp": 1796829343
   },
   "vtbs": [
     {
@@ -73538,6 +73538,23 @@
         "extra": [],
         "cn": "怀纸桐花",
         "jp": "懐紙桐花",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "6e1eef02-191d-5bb4-969a-698d61404672",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546663429868256",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "怂哆咪",
         "default": "cn"
       }
     },
