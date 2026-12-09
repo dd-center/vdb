@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796787650
+    "timestamp": 1796787895
   },
   "vtbs": [
     {
@@ -136276,6 +136276,24 @@
       "name": {
         "extra": [],
         "cn": "绯吧official",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "21ede4b5-5638-5586-9e35-738b86d76f31",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546857452079503",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "绯夜眠",
+        "en": "neru",
         "default": "cn"
       }
     },
