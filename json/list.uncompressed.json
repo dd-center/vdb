@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796844790
+    "timestamp": 1796845058
   },
   "vtbs": [
     {
@@ -23036,6 +23036,23 @@
       "name": {
         "extra": [],
         "cn": "不知名屁酱",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f60572b6-b810-5a14-a6cc-93643ecbf695",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3494381134809918",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "不知名温",
         "default": "cn"
       }
     },
