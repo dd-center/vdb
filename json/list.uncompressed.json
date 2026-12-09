@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796791670
+    "timestamp": 1796792034
   },
   "vtbs": [
     {
@@ -2447,6 +2447,23 @@
       "name": {
         "extra": [],
         "cn": "Cattleb妮可罗宾",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "964e69c9-e75c-51dc-8ed8-13697d5bc950",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "2066940563",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Cattleya_栗亞",
         "default": "cn"
       }
     },
