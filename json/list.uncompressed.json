@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796812927
+    "timestamp": 1796813105
   },
   "vtbs": [
     {
@@ -102567,6 +102567,23 @@
       "name": {
         "extra": [],
         "cn": "汐音_Shine",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "47319fc1-d178-5192-9786-b6a3510336a8",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706938382617370",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "汐音owo",
         "default": "cn"
       }
     },
