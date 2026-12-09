@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796806135
+    "timestamp": 1796806246
   },
   "vtbs": [
     {
@@ -42573,6 +42573,23 @@
       "name": {
         "extra": [],
         "cn": "司眠睡不醒",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "2edf7f93-5bc3-58bb-ab29-0f8220fdbe26",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "454485752",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "吃一口泡芙ya",
         "default": "cn"
       }
     },
