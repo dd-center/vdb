@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796806246
+    "timestamp": 1796806501
   },
   "vtbs": [
     {
@@ -155087,6 +155087,23 @@
       },
       "group": "d406e5da-ef7d-5e0f-9439-264188944758",
       "group_name": "Hololive EN"
+    },
+    {
+      "uuid": "2ec7e2a7-56f1-53f2-b57d-f107d043d5e8",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706947886910077",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "诗茵ShiY",
+        "default": "cn"
+      }
     },
     {
       "uuid": "1999723f-0e57-5da6-95e8-9af1780682ca",
