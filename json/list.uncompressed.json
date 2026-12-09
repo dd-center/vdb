@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796786880
+    "timestamp": 1796787073
   },
   "vtbs": [
     {
@@ -115358,6 +115358,25 @@
         "cn": "猫弥Mino",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "6fa77cf8-f297-53f3-b5f8-841d46d10555",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "21981074",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "猫拾穗Oryza",
+        "default": "cn"
+      },
+      "group": "cb8f50eb-2127-5a65-acef-df8ebe3743a4",
+      "group_name": "纸片人计划"
     },
     {
       "uuid": "5f8feb84-257c-5a0c-89ab-e27ffad754ac",
