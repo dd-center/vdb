@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796787895
+    "timestamp": 1796788057
   },
   "vtbs": [
     {
@@ -104786,6 +104786,24 @@
       "name": {
         "extra": [],
         "cn": "波塞冬阳",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "6d2fe871-c8f0-5d03-81d6-f47329b68d92",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706960002156995",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "波塞尔",
+        "en": "Pozel",
         "default": "cn"
       }
     },
