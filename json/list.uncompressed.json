@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796813426
+    "timestamp": 1796813539
   },
   "vtbs": [
     {
@@ -24545,6 +24545,23 @@
       }
     },
     {
+      "uuid": "c8ea83f2-451b-57dc-b99f-37e251e2f96f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "20689782",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "乌维哈斯_Uvhas",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "2b8d86d3-ecb5-5970-a072-eb386dba7cc7",
       "type": "vtuber",
       "bot": false,
@@ -38260,6 +38277,23 @@
       "name": {
         "extra": [],
         "cn": "千籁Senrai",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "faaac169-8596-5a59-9f23-27394ad79204",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "51414363",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "千糖Chitou",
         "default": "cn"
       }
     },
