@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796792847
+    "timestamp": 1796793182
   },
   "vtbs": [
     {
@@ -109458,6 +109458,23 @@
       },
       "group": "2bb25003-d023-5c1e-96a0-e7167a9c9287",
       "group_name": "PSL官方"
+    },
+    {
+      "uuid": "cb066560-bb36-5e26-ab6d-f8b9e8ce5eb1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707032062397373",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "湫宝Lullaby",
+        "default": "cn"
+      }
     },
     {
       "uuid": "2ecb4781-3f98-5ec4-bbac-1b93218a6a46",
