@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796842907
+    "timestamp": 1796843036
   },
   "vtbs": [
     {
@@ -86737,6 +86737,23 @@
       "name": {
         "extra": [],
         "cn": "月杉Tsukisugi",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "0f9df951-6487-5a8d-a765-43e9b226520b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706955126278251",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "月栖Tsuki",
         "default": "cn"
       }
     },
