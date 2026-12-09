@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796793182
+    "timestamp": 1796806135
   },
   "vtbs": [
     {
@@ -87840,6 +87840,23 @@
       },
       "group": "6a8d2bed-dc2e-5ce1-a3bd-e31317aa4e23",
       "group_name": "VirtuaReal"
+    },
+    {
+      "uuid": "2903f68b-2bf5-5ea3-92b4-1a96a951fd98",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3744999485212794",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "有宅小恋",
+        "default": "cn"
+      }
     },
     {
       "uuid": "c9a69ce3-5b48-522b-8d50-a5d5a68fccd2",
