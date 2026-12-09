@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796787141
+    "timestamp": 1796787650
   },
   "vtbs": [
     {
@@ -97333,6 +97333,23 @@
       "name": {
         "extra": [],
         "cn": "棠之可",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f8262c56-3335-56fd-99c9-064970cfd4d8",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546911057381469",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "棠果Anthea",
         "default": "cn"
       }
     },
