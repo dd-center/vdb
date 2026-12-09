@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796844669
+    "timestamp": 1796844790
   },
   "vtbs": [
     {
@@ -3690,6 +3690,23 @@
         "extra": [],
         "en": "Fey",
         "default": "en"
+      }
+    },
+    {
+      "uuid": "fda0c7c7-b4b6-5750-9ccb-b5eef6896619",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "13072806",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "Fimer非墨",
+        "default": "cn"
       }
     },
     {
