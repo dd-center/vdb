@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796829980
+    "timestamp": 1796832513
   },
   "vtbs": [
     {
@@ -44523,6 +44523,24 @@
       "name": {
         "extra": [],
         "cn": "咩小忒",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "d5693fd9-8e4e-5819-8661-5f5c0ba18b72",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707038215441349",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "咩有办法啦",
+        "en": "Meo",
         "default": "cn"
       }
     },
