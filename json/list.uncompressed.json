@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796829343
+    "timestamp": 1796829388
   },
   "vtbs": [
     {
@@ -116582,6 +116582,23 @@
         "default": "cn"
       },
       "group": "a466cec7-5670-59a2-8dd4-66d1a73ad32a"
+    },
+    {
+      "uuid": "89924638-bc03-5d78-ac9c-b8184c88e312",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707044974561529",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "玄色望nozomi",
+        "default": "cn"
+      }
     },
     {
       "uuid": "8b81ecb2-639a-5074-9e7f-f68229f143a5",
