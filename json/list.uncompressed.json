@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796843179
+    "timestamp": 1796843411
   },
   "vtbs": [
     {
@@ -65704,6 +65704,23 @@
       "name": {
         "extra": [],
         "cn": "尤野uu",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "615703b1-2e73-5515-9b21-003bfb17fb22",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546866973150003",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "尤鲤-咕咕老婆宠冠",
         "default": "cn"
       }
     },
