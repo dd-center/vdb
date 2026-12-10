@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796845296
+    "timestamp": 1796867357
   },
   "vtbs": [
     {
@@ -133513,6 +133513,23 @@
       },
       "group": "682089de-7fe5-5303-8939-37eeab633407",
       "group_name": "WACTOR"
+    },
+    {
+      "uuid": "ae0bf429-b227-536f-9bd8-ed8d81107cd1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "456989668",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "紫亦ovo",
+        "default": "cn"
+      }
     },
     {
       "uuid": "78e1293c-01d1-5e7e-b43a-489f4dfa4b5f",
