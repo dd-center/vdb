@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796886848
+    "timestamp": 1796886856
   },
   "vtbs": [
     {
@@ -89027,6 +89027,23 @@
       "name": {
         "extra": [],
         "cn": "木木宅Mum",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "3a45b2fd-bf3b-5a3f-8791-c94b4c13ef05",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3632305648175387",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "木木芽Ember",
         "default": "cn"
       }
     },
