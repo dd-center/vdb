@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796873805
+    "timestamp": 1796886848
   },
   "vtbs": [
     {
@@ -28664,6 +28664,23 @@
       },
       "group": "f076e35d-500d-57ba-9149-6caed8275768",
       "group_name": "P-SP"
+    },
+    {
+      "uuid": "86f2e2fd-f083-54c3-89c9-71b70cd58f21",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546757298391404",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "伊索蕾雅",
+        "default": "cn"
+      }
     },
     {
       "uuid": "394fb8eb-c407-5098-a607-aa4d088eb65c",
@@ -92661,6 +92678,23 @@
       "name": {
         "extra": [],
         "cn": "柚木玄_Teca",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "63571b5e-95ab-5fa9-ac01-8493882a35f7",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546817344047944",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "柚木由子茶Yoyo",
         "default": "cn"
       }
     },
