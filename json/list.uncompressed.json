@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796867357
+    "timestamp": 1796871974
   },
   "vtbs": [
     {
@@ -37739,7 +37739,9 @@
         "extra": [],
         "cn": "千夜澪mio",
         "default": "cn"
-      }
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "group_name": "月盈街"
     },
     {
       "uuid": "793fc7cd-ef78-5ded-8b5d-7d8396b586c5",
@@ -79579,6 +79581,25 @@
       }
     },
     {
+      "uuid": "e6d1d43e-3a68-5c0d-b01a-9495c9f204bf",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3691000507665298",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "昔露Hiru",
+        "default": "cn"
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "group_name": "月盈街"
+    },
+    {
       "uuid": "b5623b32-5a63-55e7-ae03-aa2e9be509e6",
       "type": "vtuber",
       "bot": false,
@@ -86984,6 +87005,24 @@
         "cn": "月璃Yori",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "type": "group",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546821511089011",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "月盈街",
+        "default": "cn"
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85"
     },
     {
       "uuid": "c2994bfb-e6bc-53d7-a18d-0bf9b12cccc6",
@@ -117258,6 +117297,25 @@
       }
     },
     {
+      "uuid": "133c3d48-42ad-5ac7-8983-95f441fd06c1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "230155437",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "玥露Yoru",
+        "default": "cn"
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "group_name": "月盈街"
+    },
+    {
       "uuid": "2052bd62-554d-5c17-a21e-bdbb5d24cfe8",
       "type": "vtuber",
       "bot": false,
@@ -122716,6 +122774,25 @@
       },
       "group": "e0c583c9-7625-53bd-84c1-5cca0c419a7b",
       "group_name": "ViViD"
+    },
+    {
+      "uuid": "c494cc2b-5ab7-545b-ab03-43dc91c5dcee",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707027096340697",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "白眠Shiro",
+        "default": "cn"
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "group_name": "月盈街"
     },
     {
       "uuid": "3c6d56f7-98de-501a-bbd0-60e8b170457d",
@@ -135742,6 +135819,25 @@
       }
     },
     {
+      "uuid": "8ae3c6ba-c663-54de-af21-4c29cd3487bd",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "109825259",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "结城绯Yuuki",
+        "default": "cn"
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "group_name": "月盈街"
+    },
+    {
       "uuid": "d1235cbe-177a-57c3-8260-b25d2a36b16c",
       "type": "vtuber",
       "bot": false,
@@ -136095,6 +136191,25 @@
         "cn": "绫月乃萝",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "58a0b8c1-32b4-53a4-9de5-a584053b7223",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706992008890447",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "绫月千音",
+        "default": "cn"
+      },
+      "group": "52529134-406c-53b3-8db9-c592d90ffb85",
+      "group_name": "月盈街"
     },
     {
       "uuid": "5ee10674-65e0-5d37-87a0-cb8610abd97a",
