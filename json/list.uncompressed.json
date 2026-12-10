@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796886856
+    "timestamp": 1796903588
   },
   "vtbs": [
     {
@@ -25647,6 +25647,25 @@
         "cn": "二羽凛奈",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "a5abad60-df01-52b3-b87f-d092e52acab0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1951634061",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "中文": "二蛋Neko",
+        "default": "中文"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
     },
     {
       "uuid": "b0e76c81-0e92-507b-9c0e-f456dc46c53f",
