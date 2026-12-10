@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796903588
+    "timestamp": 1796903636
   },
   "vtbs": [
     {
@@ -88208,6 +88208,25 @@
         "cn": "朔月_Saku",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "6a17230a-0901-51e7-9ada-fcbf603399a9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546696210451419",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "朔月千秋",
+        "default": "cn"
+      },
+      "group": "cb8f50eb-2127-5a65-acef-df8ebe3743a4",
+      "group_name": "纸片人计划"
     },
     {
       "uuid": "e299d8c3-3b7e-5cdf-9cdc-97f8bd7284d5",
