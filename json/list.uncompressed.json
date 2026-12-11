@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796963304
+    "timestamp": 1796963627
   },
   "vtbs": [
     {
@@ -69262,6 +69262,23 @@
       },
       "group": "0c089df5-5af9-50fd-94ea-b469b6847d0f",
       "group_name": "Hololive ID (印尼分部)"
+    },
+    {
+      "uuid": "07f59a4c-4407-5422-9a8d-8cc6673ce031",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "94907592",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "帕泊papo",
+        "default": "cn"
+      }
     },
     {
       "uuid": "7ba80e8f-7674-5d52-b3ea-e74bd51e15be",
