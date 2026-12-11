@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796963284
+    "timestamp": 1796963304
   },
   "vtbs": [
     {
@@ -88858,6 +88858,23 @@
       }
     },
     {
+      "uuid": "6a34f920-7599-5250-b2ea-3d5f2d5d2da0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "1241123284",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "木头猫saku",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "dfbf0846-0db2-54a9-a22d-8aa0f6d0dcfc",
       "type": "vtuber",
       "bot": false,
@@ -150199,6 +150216,23 @@
       "name": {
         "extra": [],
         "cn": "落子莯是酸哒",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "50499359-5183-5b80-b677-46e392cb675d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "37655185",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "落屹Louris",
         "default": "cn"
       }
     },
