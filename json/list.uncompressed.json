@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796910139
+    "timestamp": 1796963248
   },
   "vtbs": [
     {
@@ -75179,6 +75179,23 @@
       "name": {
         "extra": [],
         "cn": "慕酒酒丶",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "f4a0a2fe-1bed-5423-8da9-daf7a740a4dc",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546603918985595",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "慕阳ukI",
         "default": "cn"
       }
     },
