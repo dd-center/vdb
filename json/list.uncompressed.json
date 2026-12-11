@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1796963627
+    "timestamp": 1796963650
   },
   "vtbs": [
     {
@@ -120258,6 +120258,23 @@
       "name": {
         "extra": [],
         "cn": "甜茶兔Tian",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c5770de8-f5bd-530b-8854-bca4e56b9a89",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546666158263061",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "甜茶酱er",
         "default": "cn"
       }
     },
