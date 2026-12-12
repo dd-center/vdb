@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797062829
+    "timestamp": 1797062882
   },
   "vtbs": [
     {
@@ -2116,6 +2116,23 @@
         "extra": [],
         "en": "BiBiDao",
         "default": "en"
+      }
+    },
+    {
+      "uuid": "f5ff30b6-2a9e-5471-bf0b-e0f8fd46a953",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747579986709818",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "BiGNiCO_NiCO",
+        "default": "cn"
       }
     },
     {
