@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797084427
+    "timestamp": 1797101919
   },
   "vtbs": [
     {
@@ -131642,6 +131642,23 @@
       "name": {
         "extra": [],
         "cn": "简叶Kanai",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "62dc0623-5e00-55bb-a7c7-56d177a4e393",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3461578506635886",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "简宁_Ning",
         "default": "cn"
       }
     },
