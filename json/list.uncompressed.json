@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797062720
+    "timestamp": 1797062829
   },
   "vtbs": [
     {
@@ -173519,6 +173519,23 @@
         "extra": [],
         "jp": "驱动露露Official",
         "default": "jp"
+      }
+    },
+    {
+      "uuid": "315a884e-69ee-57b8-8dfb-48262b20b455",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707044393651126",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "驳远pica",
+        "default": "cn"
       }
     },
     {
