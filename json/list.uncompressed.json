@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797101919
+    "timestamp": 1797132321
   },
   "vtbs": [
     {
@@ -44101,6 +44101,23 @@
       "name": {
         "extra": [],
         "cn": "咔比大王Kingu",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c4200419-5e59-58bd-8ae2-caa8a87a62df",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546821936810980",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "咔滋Kaz",
         "default": "cn"
       }
     },
