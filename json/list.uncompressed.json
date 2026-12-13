@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797132321
+    "timestamp": 1797140689
   },
   "vtbs": [
     {
@@ -171967,6 +171967,23 @@
         "extra": [],
         "cn": "颂温暖",
         "en": "Swanna",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "26cd2310-595d-596c-bdb4-96af56aee432",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546720646465748",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "颂茵茵",
         "default": "cn"
       }
     },
