@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797228357
+    "timestamp": 1797242328
   },
   "vtbs": [
     {
@@ -174370,6 +174370,23 @@
       "name": {
         "extra": [],
         "cn": "魔夜依",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "2209d14b-5af1-5c66-9f28-7c81a7f9bd6b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707032540547479",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "魔女Vera_Yawu",
         "default": "cn"
       }
     },
