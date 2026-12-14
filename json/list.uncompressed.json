@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797140689
+    "timestamp": 1797215168
   },
   "vtbs": [
     {
@@ -41196,6 +41196,23 @@
         "jp": "双葉汐音",
         "cn": "双叶汐音",
         "default": "jp"
+      }
+    },
+    {
+      "uuid": "5f933662-7715-59a2-9b37-e2800701db47",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "480466830",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "双霜hana",
+        "default": "cn"
       }
     },
     {
