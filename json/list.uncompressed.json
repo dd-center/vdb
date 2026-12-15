@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797342636
+    "timestamp": 1797359816
   },
   "vtbs": [
     {
@@ -28700,6 +28700,30 @@
       },
       "group": "f076e35d-500d-57ba-9149-6caed8275768",
       "group_name": "P-SP"
+    },
+    {
+      "uuid": "d3e20264-f006-5a17-ad08-14ac81c09848",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546723064482658",
+          "type": "official",
+          "platform": "bilibili"
+        },
+        {
+          "id": "https://isoth.live",
+          "type": "official",
+          "platform": "other"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "伊索斯Isoth",
+        "default": "cn"
+      },
+      "group": "5074200f-7ef8-5480-920e-6c21f74cedd6",
+      "group_name": "幻想社Fantas1A"
     },
     {
       "uuid": "86f2e2fd-f083-54c3-89c9-71b70cd58f21",
