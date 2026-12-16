@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797359816
+    "timestamp": 1797417075
   },
   "vtbs": [
     {
@@ -173337,6 +173337,25 @@
         "cn": "馋馋饿了",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "f7591af1-dc2e-5a0b-9697-5bdbef16846f",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747570849418241",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "馒头大王-Fantong",
+        "default": "cn"
+      },
+      "group": "6632237b-4675-5fe6-b8e5-96d3b89e8d83",
+      "group_name": "圣魔社SeiMa"
     },
     {
       "uuid": "c62b6d72-b6ca-5e36-b72c-c62e20f045b4",
