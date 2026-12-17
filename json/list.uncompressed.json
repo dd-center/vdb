@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797417075
+    "timestamp": 1797512223
   },
   "vtbs": [
     {
@@ -108585,6 +108585,23 @@
       "name": {
         "extra": [],
         "cn": "清影醉是兔兔吖",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "31cead81-4daf-5b1c-8e8f-8914414d5cbf",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546858121071478",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "清悠歌",
         "default": "cn"
       }
     },
