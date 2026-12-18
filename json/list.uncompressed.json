@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797558840
+    "timestamp": 1797612772
   },
   "vtbs": [
     {
@@ -45692,6 +45692,23 @@
       "name": {
         "extra": [],
         "cn": "唯伊FireFox",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7c9ec256-827f-5243-97db-4897f809f539",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546870838200331",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "唯汐viki",
         "default": "cn"
       }
     },
@@ -143534,6 +143551,25 @@
         "cn": "花汐月Ty",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "bedae218-d328-5412-9c06-5b825e036a07",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "588255869",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "花沢Flora",
+        "default": "cn"
+      },
+      "group": "89e5da70-fabf-5934-82bd-9e0ee5012474",
+      "group_name": "幻想社Symphony"
     },
     {
       "uuid": "8f6adb9a-f5a9-5ec6-b7b7-eec627a15999",
