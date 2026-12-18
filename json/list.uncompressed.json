@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797512223
+    "timestamp": 1797558840
   },
   "vtbs": [
     {
@@ -123636,6 +123636,23 @@
       },
       "group": "f0f6db36-c594-50bd-ae6a-5032878a8ce6",
       "group_name": "Wenthernten"
+    },
+    {
+      "uuid": "922d7e5d-1458-59fe-a9b5-c68c8eafb56c",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546954927704252",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "白辞淑",
+        "default": "cn"
+      }
     },
     {
       "uuid": "5767469c-62d5-50a6-9f4b-695e205686fe",
