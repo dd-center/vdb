@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797697187
+    "timestamp": 1797753489
   },
   "vtbs": [
     {
@@ -34743,6 +34743,23 @@
       "name": {
         "extra": [],
         "cn": "凌喵咲夜_Channel",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "22950b9a-882a-555b-9a8b-28e46671e363",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "33353007",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "凌子涵",
         "default": "cn"
       }
     },
