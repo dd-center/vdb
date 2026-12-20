@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797753489
+    "timestamp": 1797753660
   },
   "vtbs": [
     {
@@ -88384,6 +88384,23 @@
       "name": {
         "extra": [],
         "cn": "朔月千秋的私密地带",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7be8665f-3290-5915-bb76-b29127c1986d",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "401725731",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "朔绯dir",
         "default": "cn"
       }
     },
