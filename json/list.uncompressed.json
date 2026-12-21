@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797753660
+    "timestamp": 1797828766
   },
   "vtbs": [
     {
@@ -139191,6 +139191,23 @@
       "name": {
         "extra": [],
         "cn": "翎音酱-Channel",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "d483ee14-54a6-54a3-94f2-55fc095be176",
+      "type": "vtuber",
+      "bot": true,
+      "accounts": [
+        {
+          "id": "3747562655845232",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "翠尾巴",
         "default": "cn"
       }
     },
