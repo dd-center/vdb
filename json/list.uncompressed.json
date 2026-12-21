@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797828766
+    "timestamp": 1797858250
   },
   "vtbs": [
     {
@@ -83778,6 +83778,23 @@
       "name": {
         "extra": [],
         "cn": "春璃",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "3e548fa8-230a-551b-97f5-76bf0b8d751b",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546785320536252",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "春绯小语",
         "default": "cn"
       }
     },
