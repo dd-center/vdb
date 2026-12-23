@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1797858250
+    "timestamp": 1798002346
   },
   "vtbs": [
     {
@@ -25628,6 +25628,23 @@
       "name": {
         "extra": [],
         "cn": "二岚Crystal",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "037da669-4c77-5203-98b7-891cea468019",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707048264993430",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "二月_Official",
         "default": "cn"
       }
     },
