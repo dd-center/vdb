@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798198861
+    "timestamp": 1798198942
   },
   "vtbs": [
     {
@@ -116024,6 +116024,23 @@
       "name": {
         "extra": [],
         "cn": "猫猫虫池颂",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a75f39e7-f9b2-5a2b-b8af-598ea56f9fe1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "386297160",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "猫猫饱饱_",
         "default": "cn"
       }
     },
