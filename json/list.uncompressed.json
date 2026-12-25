@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798002413
+    "timestamp": 1798198861
   },
   "vtbs": [
     {
@@ -91377,6 +91377,23 @@
       }
     },
     {
+      "uuid": "6102f0ad-bbc4-5ac3-b524-4faa81cb8e60",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3546866396432825",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "林响响Sherry丷唱见连",
+        "default": "cn"
+      }
+    },
+    {
       "uuid": "d4f95e0b-a297-59be-bb28-28f6f9f7312b",
       "type": "vtuber",
       "bot": false,
@@ -127647,6 +127664,23 @@
       "name": {
         "extra": [],
         "cn": "祁谣啊",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "a25726e2-4138-5ac9-9d54-0c8c734582a0",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "152399279",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "祁雾kiri",
         "default": "cn"
       }
     },
