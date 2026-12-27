@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798373382
+    "timestamp": 1798374433
   },
   "vtbs": [
     {
@@ -77886,6 +77886,23 @@
       },
       "group": "b25b6594-eaa6-5b16-a112-c81a853f4815",
       "group_name": "新科动漫"
+    },
+    {
+      "uuid": "fedc9178-e4f8-51a1-bef6-dda431faeab1",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747590405360867",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "新科娘_XIN频道",
+        "default": "cn"
+      }
     },
     {
       "uuid": "67eb5dec-dffe-518c-8520-ad2462ab7a5c",
