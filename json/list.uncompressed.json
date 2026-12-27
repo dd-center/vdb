@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798198942
+    "timestamp": 1798373382
   },
   "vtbs": [
     {
@@ -133503,6 +133503,23 @@
       },
       "group": "6a8d2bed-dc2e-5ce1-a3bd-e31317aa4e23",
       "group_name": "VirtuaReal"
+    },
+    {
+      "uuid": "d2a53b8f-ae5f-56ff-bc2a-85dab705bec9",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "378538735",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "糯米SnuomiQ",
+        "default": "cn"
+      }
     },
     {
       "uuid": "6c16ded4-fc25-5133-a455-7a3d89d68124",
