@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798512885
+    "timestamp": 1798512938
   },
   "vtbs": [
     {
@@ -42303,6 +42303,25 @@
         "cn": "叶启棠",
         "default": "cn"
       }
+    },
+    {
+      "uuid": "74248f9c-5803-5e8a-ad2c-1430c1ad7332",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3747571413552436",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "叶妍ayan",
+        "default": "cn"
+      },
+      "group": "218b0d7d-1e21-55df-b781-334ec4d4fe72",
+      "group_name": "星彩学园"
     },
     {
       "uuid": "a3afa984-f8e0-5860-ad07-52962e7a02a8",
@@ -100759,6 +100778,23 @@
       "name": {
         "extra": [],
         "cn": "歌带鵐Melo",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "7e9dad3f-d899-5aaf-a237-dcd73e605c99",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3707011692759863",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "歌猫力mori",
         "default": "cn"
       }
     },
