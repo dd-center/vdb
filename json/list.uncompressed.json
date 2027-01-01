@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798807944
+    "timestamp": 1798807993
   },
   "vtbs": [
     {
@@ -154524,6 +154524,23 @@
       "name": {
         "extra": [],
         "cn": "西木木木栗",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "0101a549-3433-5188-adb0-4221a7f96864",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3494359219571536",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "西柚yuzie",
         "default": "cn"
       }
     },
