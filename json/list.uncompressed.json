@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798808080
+    "timestamp": 1798808099
   },
   "vtbs": [
     {
@@ -133285,6 +133285,23 @@
       "name": {
         "extra": [],
         "cn": "粢饭_Ri",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "5dfe3d6d-c484-5ee2-b766-a61890030914",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "247707919",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "粤野兔Moon",
         "default": "cn"
       }
     },
