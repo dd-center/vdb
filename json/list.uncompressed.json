@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798808001
+    "timestamp": 1798808080
   },
   "vtbs": [
     {
@@ -44216,6 +44216,23 @@
       },
       "group": "507b983e-c810-542e-b686-87f514722181",
       "group_name": "多维变奏MDV"
+    },
+    {
+      "uuid": "296de8f0-56d5-5275-a0cf-5ae83918384c",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "15095091",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "咒棉夜夜",
+        "default": "cn"
+      }
     },
     {
       "uuid": "0b9c0d65-4941-51e5-b873-4354bbbb98d3",
