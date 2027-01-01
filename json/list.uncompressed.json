@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798807796
+    "timestamp": 1798807944
   },
   "vtbs": [
     {
@@ -108521,6 +108521,23 @@
       "name": {
         "extra": [],
         "cn": "深山大狐喵",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "14cd9d87-3f5d-5249-9df4-067b6807a986",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3493077599652761",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "深月_ShinTsuki",
         "default": "cn"
       }
     },
