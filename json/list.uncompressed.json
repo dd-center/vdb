@@ -37,7 +37,7 @@
       "acfun": "https://www.acfun.cn/u/{id}",
       "pomeet": "https://www.pomeet.com/{id}"
     },
-    "timestamp": 1798713241
+    "timestamp": 1798807796
   },
   "vtbs": [
     {
@@ -94112,6 +94112,23 @@
       "name": {
         "extra": [],
         "cn": "栗兹Aliza",
+        "default": "cn"
+      }
+    },
+    {
+      "uuid": "c4d0a18d-5d1f-5251-b65a-dace80bb6e53",
+      "type": "vtuber",
+      "bot": false,
+      "accounts": [
+        {
+          "id": "3706946513275601",
+          "type": "official",
+          "platform": "bilibili"
+        }
+      ],
+      "name": {
+        "extra": [],
+        "cn": "栗卡Ria",
         "default": "cn"
       }
     },
